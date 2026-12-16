@@ -1,0 +1,1884 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《皮肤性病学》第10版 · 圈选章节知识点总结</title>
+<style>
+:root {
+  --ink: #1f2a2e;
+  --muted: #5f6f73;
+  --brand: #0e5e5a;
+  --brand-dark: #0a4643;
+  --brand-soft: #e6f1ef;
+  --accent: #c2410c;
+  --bg: #f7f5f0;
+  --paper: #fffdf9;
+  --line: #e4ded2;
+  --sidebar: 276px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Source Han Sans SC", "Noto Sans CJK SC", sans-serif;
+  font-size: 15.5px;
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+
+/* sidebar */
+.sidebar {
+  position: fixed; top: 0; left: 0; bottom: 0;
+  width: var(--sidebar);
+  background: linear-gradient(180deg, #0d4f4c 0%, #0b4340 100%);
+  color: #e9f3f1;
+  padding: 28px 18px 24px;
+  overflow-y: auto;
+  z-index: 20;
+}
+.brand { padding: 0 10px 18px; border-bottom: 1px solid rgba(255,255,255,.14); margin-bottom: 14px; }
+.brand .book { font-size: 12px; letter-spacing: .18em; color: #9fc9c4; margin-bottom: 6px; }
+.brand .title { font-size: 20px; font-weight: 700; line-height: 1.4; color: #fff; }
+.brand .sub { font-size: 12px; color: #a9cfca; margin-top: 6px; }
+.nav-label {
+  font-size: 11px; letter-spacing: .16em; color: #8fbfb9;
+  padding: 12px 10px 6px; font-weight: 600;
+}
+.sidebar a {
+  display: flex; align-items: baseline; gap: 8px;
+  padding: 7px 10px; border-radius: 8px;
+  font-size: 13.5px; color: #d6e8e5; line-height: 1.5;
+  transition: background .15s, color .15s;
+}
+.sidebar a:hover { background: rgba(255,255,255,.08); color: #fff; }
+.sidebar a.active { background: #fff; color: var(--brand-dark); font-weight: 600; }
+.nav-num { font-size: 11px; opacity: .7; min-width: 46px; }
+.sidebar a.active .nav-num { opacity: .85; }
+
+/* main */
+.main { margin-left: var(--sidebar); padding: 0 48px 80px; }
+.wrap { max-width: 920px; margin: 0 auto; }
+
+.hero {
+  padding: 64px 0 42px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 36px;
+}
+.hero .eyebrow {
+  display: inline-block; font-size: 12px; letter-spacing: .18em;
+  color: var(--brand); background: var(--brand-soft);
+  padding: 4px 12px; border-radius: 99px; font-weight: 600;
+}
+.hero h1 {
+  font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", SimSun, serif;
+  font-size: clamp(30px, 4.2vw, 42px);
+  line-height: 1.32; margin: 18px 0 12px; color: #143b39;
+  letter-spacing: .01em;
+}
+.hero p.lead { color: var(--muted); font-size: 15px; margin: 0 0 22px; max-width: 700px; }
+.hero .meta { display: flex; flex-wrap: wrap; gap: 10px; }
+.hero .meta span {
+  font-size: 12.5px; color: #4d6064; background: #f0ede5;
+  border: 1px solid var(--line); border-radius: 6px; padding: 4px 10px;
+}
+.scope-note {
+  background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--brand);
+  border-radius: 10px; padding: 16px 20px; font-size: 13.5px; color: #435457;
+  margin-top: 26px; line-height: 1.8;
+}
+.scope-note b { color: var(--brand-dark); }
+
+/* chapter */
+.chapter { padding-top: 22px; margin-bottom: 30px; }
+.chapter + .chapter { border-top: 1px dashed #d8d0c1; margin-top: 46px; padding-top: 40px; }
+.chapter-head { margin-bottom: 22px; }
+.chapter-kicker {
+  font-size: 11.5px; letter-spacing: .18em; color: var(--accent);
+  font-weight: 700; margin-bottom: 4px;
+}
+.chapter h1 {
+  font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", SimSun, serif;
+  font-size: clamp(24px, 3vw, 31px); margin: 0; color: #143b39;
+  line-height: 1.4; font-weight: 700;
+}
+.chapter-body {
+  background: var(--paper); border: 1px solid var(--line);
+  border-radius: 14px; padding: 30px 34px 26px;
+  box-shadow: 0 1px 2px rgba(38, 30, 10, .03);
+}
+.chapter-body h2 {
+  font-size: 18.5px; margin: 30px 0 12px; padding: 8px 0 8px 14px;
+  border-left: 4px solid var(--brand); color: var(--brand-dark);
+  background: linear-gradient(90deg, var(--brand-soft), transparent 78%);
+  border-radius: 0 6px 6px 0; line-height: 1.4;
+}
+.chapter-body h2:first-child { margin-top: 0; }
+.chapter-body h3 { font-size: 16px; margin: 20px 0 8px; color: #25413f; }
+.chapter-body p { margin: 10px 0; }
+.chapter-body strong { color: #123f3c; font-weight: 700; }
+.chapter-body ul, .chapter-body ol { margin: 8px 0 14px; padding-left: 22px; }
+.chapter-body li { margin: 6px 0; }
+.chapter-body li::marker { color: var(--brand); }
+.chapter-body ul li::marker { content: "· "; font-weight: 700; }
+.chapter-body blockquote {
+  margin: 14px 0; padding: 10px 16px; background: #f4f0e6;
+  border-left: 3px solid #c9b88f; border-radius: 0 8px 8px 0; color: #4a4a40;
+}
+.chapter-body code { font: inherit; }
+.star { color: var(--accent); font-weight: 700; margin-right: 1px; }
+.chapter-body table {
+  border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 14px;
+}
+.chapter-body th, .chapter-body td { border: 1px solid #ddd4c4; padding: 8px 10px; text-align: left; }
+.chapter-body th { background: #f2eee4; color: #2c4442; }
+
+/* footer */
+.footer {
+  margin-top: 60px; padding-top: 22px; border-top: 1px solid var(--line);
+  color: #7c8a8c; font-size: 12.5px; text-align: center;
+}
+
+/* back to top */
+#toTop {
+  position: fixed; right: 26px; bottom: 26px; width: 42px; height: 42px;
+  border-radius: 50%; border: 1px solid var(--line); background: #fff;
+  color: var(--brand); font-size: 18px; cursor: pointer; display: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,.08); z-index: 30;
+}
+#toTop.show { display: block; }
+
+@media (max-width: 1000px) {
+  .sidebar {
+    position: sticky; top: 0; left: auto; bottom: auto; width: 100%;
+    height: auto; padding: 12px 16px; display: flex; align-items: center;
+    gap: 14px; overflow-x: auto; overflow-y: hidden; white-space: nowrap;
+  }
+  .brand { border: none; padding: 0 10px 0 0; margin: 0; flex: 0 0 auto; }
+  .brand .sub, .brand .book { display: none; }
+  .brand .title { font-size: 15px; white-space: nowrap; }
+  .nav-group { display: flex; align-items: center; gap: 4px; }
+  .nav-label { display: none; }
+  .sidebar a { padding: 5px 9px; font-size: 12.5px; white-space: nowrap; }
+  .nav-num { min-width: auto; }
+  .main { margin-left: 0; padding: 0 18px 60px; }
+  .hero { padding: 34px 0 26px; }
+  .chapter-body { padding: 22px 18px 18px; border-radius: 10px; }
+}
+@media print {
+  body { background: #fff; font-size: 11pt; }
+  .sidebar, #toTop { display: none !important; }
+  .main { margin: 0; padding: 0; }
+  .chapter-body { border: none; box-shadow: none; padding: 0; }
+  .chapter { page-break-before: always; border: none !important; }
+  .chapter:first-of-type { page-break-before: avoid; }
+  .chapter-body h2 { background: none; }
+}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">
+    <div class="book">DERMATOVENEREOLOGY · 10TH ED.</div>
+    <div class="title">皮肤性病学</div>
+    <div class="sub">第10版 · 圈选章节知识点总结</div>
+  </div>
+  <div class="nav-group"><div class="nav-label">第一篇　总论</div><a href="#ch02" data-target="ch02"><span class="nav-num">第二章</span>皮肤的结构</a><a href="#ch03" data-target="ch03"><span class="nav-num">第三章</span>皮肤的功能</a><a href="#ch04" data-target="ch04"><span class="nav-num">第四章</span>皮肤病和性病的临床表现</a><a href="#ch05" data-target="ch05"><span class="nav-num">第五章</span>皮肤病和性病的辅助检查方法</a></div>
+<div class="nav-group"><div class="nav-label">第二篇　各论</div><a href="#ch10" data-target="ch10"><span class="nav-num">第十章</span>病毒性皮肤病</a><a href="#ch11" data-target="ch11"><span class="nav-num">第十一章</span>细菌性皮肤病</a><a href="#ch15" data-target="ch15"><span class="nav-num">第十五章</span>荨麻疹类皮肤病</a><a href="#ch16" data-target="ch16"><span class="nav-num">第十六章</span>药疹</a><a href="#ch19" data-target="ch19"><span class="nav-num">第十九章</span>红斑丘疹鳞屑性皮肤病</a><a href="#ch21" data-target="ch21"><span class="nav-num">第二十一章</span>大疱性皮肤病</a><a href="#ch24" data-target="ch24"><span class="nav-num">第二十四章</span>皮肤附属器疾病</a><a href="#ch28" data-target="ch28"><span class="nav-num">第二十八章</span>皮肤肿瘤</a><a href="#ch29" data-target="ch29"><span class="nav-num">第二十九章</span>性传播疾病</a></div>
+</aside>
+<main class="main">
+  <div class="wrap">
+    <header class="hero">
+      <span class="eyebrow">STUDY NOTES · 考试复习</span>
+      <h1>《皮肤性病学》第10版<br>圈选章节知识点总结</h1>
+      <p class="lead">依据教材目录中圈出的 13 个章节整理，覆盖总论基础与各论常见病、多发病的核心考点：概念、病因、临床表现、诊断与鉴别、治疗原则。</p>
+      <div class="meta">
+        <span>教材：人民卫生出版社《皮肤性病学》第10版</span>
+        <span>共 13 章 · 9 大各论章节</span>
+        <span>★ 为高频重点</span>
+      </div>
+      <div class="scope-note">
+        <b>收录范围：</b>第二章 皮肤的结构、第三章 皮肤的功能、第四章 皮肤病和性病的临床表现、第五章 皮肤病和性病的辅助检查方法、第十章 病毒性皮肤病、第十一章 细菌性皮肤病、第十五章 荨麻疹类皮肤病、第十六章 药疹、第十九章 红斑丘疹鳞屑性皮肤病、第二十一章 大疱性皮肤病、第二十四章 皮肤附属器疾病、第二十八章 皮肤肿瘤、第二十九章 性传播疾病。
+      </div>
+    </header>
+    <section class="chapter" id="ch02">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第一篇 · 总论</div>
+<h1>第二章 皮肤的结构</h1>
+</div>
+<div class="chapter-body">
+<p><strong>概述</strong>：皮肤是人体最大的器官，总重量约占体重的 16%；成人皮肤总面积约 1.5～2m²，新生儿约 0.21m²；不含皮下组织的厚度为 0.5～4mm（眼睑最薄＜1mm，枕部、背部、臀部及掌跖可达 3～4mm）。由表皮、真皮、皮下组织构成，表皮与真皮由基底膜带连接；附属器包括毛发、皮脂腺、汗腺、甲。皮沟、皮嵴将皮肤分为皮野；掌跖及指（趾）屈侧的涡纹状为指（趾）纹，样式由遗传决定。<span class="star">★</span>分有毛薄皮肤与无毛厚皮肤（掌跖、指趾屈侧）两型，口唇、外阴、肛门等皮肤黏膜交界处结构特殊。</p>
+<h2>第一节 表皮</h2>
+<p>表皮在组织学上属复层鳞状上皮，主要细胞：角质形成细胞、黑素细胞、朗格汉斯细胞、梅克尔细胞。</p>
+<p><strong>（一）角质形成细胞</strong>：占表皮细胞 80% 以上，外胚层来源，可产生角蛋白；按分化阶段由深至浅分五层。</p>
+<ul>
+<li><strong>基底层</strong>：一层立方形/圆柱状细胞，长轴与真皮-表皮交界垂直；胞质嗜碱性、核分裂象常见，核上方黑素颗粒呈帽状排列；张力细丝约 5nm；底部借半桥粒附着；表达 K5/K14。约 30% 细胞处于核分裂期；表皮通过（更替）时间约 28 天（移行至颗粒层约 14 天＋移行至角质层脱落约 14 天）。</li>
+<li><strong>棘层</strong>：4～8 层多角形细胞，突起连接成桥粒；出现角质小体（Odland 小体，100～300nm，分泌脂质前体）；表达 K1/K10。</li>
+<li><strong>颗粒层</strong>：含嗜碱性透明角质颗粒（丝聚合蛋白原、角蛋白纤维、兜甲蛋白）；薄处 1～3 层，掌跖可达 10 层。</li>
+<li><strong>透明层</strong>：仅见于掌跖，2～3 层扁平无核细胞，嗜伊红、均质、强折光。</li>
+<li><strong>角质层</strong>：5～20 层死亡扁平细胞（掌跖 40～50 层），充满角蛋白，桥粒消失而易于脱落。</li>
+</ul>
+<p><strong>（二）黑素细胞</strong>：源于外胚层神经嵴，位于基底层和毛囊，约占基底层细胞 10%；数量与部位、年龄有关，与肤色、人种、性别无关。HE 胞质透明，银染色/多巴染色示树枝状突起；黑素小体含酪氨酸酶，为合成黑素场所。1 个黑素细胞向周围 10～36 个角质形成细胞供黑素＝1 个表皮黑素单位；肤色差异取决于黑素小体/色素颗粒数量与分布模式。</p>
+<p><strong>（三）朗格汉斯细胞</strong>：骨髓单核巨噬细胞来源，抗原识别、摄取、加工、提呈；分布于基底层以上表皮及毛囊上皮，占表皮细胞 3%～5%，面颈部多、掌跖少。HE 不易识别；氯化金及 ATP 酶染色阳性，多巴染色阴性；电镜见特征性 Birbeck 颗粒（朗格汉斯颗粒，网球拍样）；特异性标记 CD1a、CD207（Langerin），另有 Fc 受体、C3b 受体、MHCⅡ类分子、S-100 等。</p>
+<p><strong>（四）梅克尔细胞</strong>：来源未明，位于基底层，借桥粒与角质形成细胞相连但无半桥粒，不随角质形成细胞上移；与感觉神经末梢构成梅克尔细胞-轴突复合体，感受机械刺激；胞质含 80～100nm 神经内分泌颗粒；CK20 特异性高。</p>
+<p><strong>（五）连接结构</strong></p>
+<ul>
+<li><strong>桥粒</strong>：角质形成细胞间连接；直径 0.2～0.5μm、厚 30～60nm，透明间隙 20～30nm；跨膜蛋白为桥粒黏蛋白（desmoglein）、桥粒胶蛋白（desmocollin），斑蛋白为桥粒斑蛋白（desmoplakin）、斑珠蛋白（plakoglobin）。<span class="star">★</span>桥粒破坏→表皮内水疱/大疱。</li>
+<li><strong>半桥粒</strong>：基底层细胞与基底膜带间连接，致密斑含 BPAG1、BPAG2、整合素（integrin）。</li>
+<li><strong>基底膜带（BMZ）</strong>：PAS 染色呈 0.5～1.0μm 紫红色均质带；电镜四层：①胞膜层（约 8nm）；②透明层（35～40nm，板层素、锚丝）；③致密层（35～45nm，Ⅳ型胶原）；④致密下层/网板（Ⅶ型胶原、锚原纤维）。功能：连接、渗透、屏障，限制分子量＞40 000 物质通过。<span class="star">★</span>损伤→表皮下水疱/大疱。</li>
+</ul>
+<h2>第二节 真皮</h2>
+<p>中胚层来源，分乳头层（毛细血管、毛细淋巴管、游离神经末梢、囊状神经小体）与网状层（较大血管、淋巴管、神经），两层无明确界限；属不规则致密结缔组织。</p>
+<ul>
+<li><strong>胶原纤维</strong>：最丰富，HE 浅红色，由 70～140nm 胶原原纤维聚合；以Ⅰ型为主、少量Ⅲ型；抗拉力强、缺乏弹性。</li>
+<li><strong>网状纤维</strong>：幼稚胶原纤维，HE 难显示，银染黑色（嗜银纤维），40～65nm，Ⅲ型胶原，分布于乳头层及附属器、血管、神经周围。</li>
+<li><strong>弹力纤维</strong>：HE 难辨，醛品红染色紫色，直径 1～3nm，由弹性蛋白和微原纤维构成，正常占 2%～4%。</li>
+<li><strong>基质</strong>：主要成分为蛋白多糖，以透明质酸长链为骨架，形成分子筛。</li>
+<li><strong>细胞</strong>：成纤维细胞、肥大细胞为主要常驻细胞，另有巨噬细胞、真皮树突状细胞、朗格汉斯细胞等。</li>
+</ul>
+<h2>第三节 皮下组织</h2>
+<p>位于真皮下方，由疏松结缔组织及脂肪小叶组成（皮下脂肪层），含血管、淋巴管、神经、外泌汗腺和顶泌汗腺。</p>
+<h2>第四节 皮肤附属器</h2>
+<p>均由外胚层分化而来。</p>
+<ul>
+<li><strong>毛发</strong>：毛干、毛根，由内向外分髓质、皮质、毛小皮。毛囊分漏斗部（皮脂腺开口以上）、峡部（皮脂腺开口至立毛肌附着处）、下段；毛球由毛乳头和毛母质构成；毛囊干细胞位于外毛根鞘隆突区（bulge）。生长周期：生长期约 3 年、退行期约 3 周、休止期约 3 个月；约 80% 毛发处于生长期；每日脱落 70～100 根；生长速度 0.27～0.4mm/d。</li>
+<li><strong>皮脂腺</strong>：泡状腺体，导管开口于毛囊上部（立毛肌与毛囊夹角间），立毛肌收缩促排泄；一个皮脂腺＋一个毛囊＝毛囊皮脂腺单位。掌跖及指（趾）屈侧无；头面及胸背上部为皮脂溢出部位；唇红、乳晕、大小阴唇等无毛区导管直接开口于皮面；受雄激素调控。</li>
+<li><strong>外泌汗腺（小汗腺）</strong>：单曲管状腺；明细胞分泌汗液，暗细胞分泌黏蛋白并回收钠；肌上皮细胞促汗液排出；导管为两层小立方形细胞，螺旋穿过表皮开口于汗孔。分布于除唇红、鼓膜、甲床、乳头、包皮内侧、龟头、小阴唇、阴蒂外的全身，总数 160 万～400 万个，掌跖、腋、额多；受交感神经支配，递质为乙酰胆碱。</li>
+<li><strong>顶泌汗腺（大汗腺）</strong>：大管状腺，分泌部在皮下脂肪层，导管直径约为外泌汗腺 10 倍，开口于皮脂腺开口上方的毛囊上部；分布于腋窝、乳晕、脐周、肛周、包皮、阴阜、小阴唇；耵聍腺、睫腺、乳轮腺亦属之；青春期分泌旺盛，受性激素影响，交感神经递质为去甲肾上腺素。</li>
+<li><strong>甲</strong>：甲板厚 0.5～0.75mm；甲半月、甲廓、甲根、甲床、甲母质（生长区）。指甲约每 3 个月长 1cm，趾甲约每 9 个月长 1cm。</li>
+</ul>
+<h2>第五节 皮肤的神经、脉管和肌肉</h2>
+<ul>
+<li><strong>感觉神经</strong>：游离神经末梢（表皮下、毛囊周围）＋神经小体（Pacinian、Meissner、Ruffini、Krause 小体及梅克尔细胞-轴突复合体），多分布于无毛皮肤。</li>
+<li><strong>运动神经</strong>：交感节后纤维；肾上腺素能纤维支配立毛肌、血管、血管球、顶泌汗腺及外泌汗腺肌上皮细胞；胆碱能纤维支配外泌汗腺分泌细胞；面部横纹肌由面神经支配。</li>
+<li><strong>血管</strong>：乳头下血管丛（浅丛）与真皮下血管丛（深丛），垂直血管相连吻合，参与营养代谢与体温调节。</li>
+<li><strong>淋巴管</strong>：毛细淋巴管盲端起于真皮乳头层，汇合成乳头下浅淋巴网和真皮淋巴网；通透性大，组织液、游走细胞、细菌、肿瘤细胞易经淋巴管转移。</li>
+<li><strong>肌肉</strong>：立毛肌最常见（一端起自真皮乳头层，一端插入毛囊中部结缔组织鞘），收缩形成“鸡皮疙瘩”；另有阴囊肌膜、乳晕平滑肌等；面肌、颈阔肌属横纹肌。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch03">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第一篇 · 总论</div>
+<h1>第三章 皮肤的功能</h1>
+</div>
+<div class="chapter-body">
+<p>皮肤具有屏障、吸收、感觉、分泌和排泄、体温调节、物质代谢、免疫等功能。</p>
+<h2>第一节 皮肤的屏障功能</h2>
+<p>狭义屏障指表皮（尤其角质层）的物理性屏障；广义尚包括化学性、微生态和免疫性屏障。</p>
+<ul>
+<li><strong>物理性损伤防护</strong>：角质层致密柔韧，为主要防护结构；真皮胶原纤维、弹力纤维、网状纤维交织成网，提供弹性与伸展性；皮下脂肪层缓冲外力；黑素起光防护作用；电损伤防护主要由角质层完成，与角质层含水量有关。</li>
+<li><strong>化学性刺激防护</strong>：角质层是最主要结构（完整脂质膜、丰富角蛋白、细胞间丝聚蛋白）。正常皮肤偏酸性，头部、前额、腹股沟偏碱性，均有缓冲作用。</li>
+<li><strong>微生物防御</strong>：角质层细胞排列致密＋桥粒连接；含水量少、表面弱酸性不利于微生物繁殖；角质形成细胞产生抗微生物肽；角质层生理性脱落清除微生物。<span class="star">★</span>表皮屏障破坏→微生物被免疫细胞识别→诱发炎症。</li>
+<li><strong>防止营养物质丢失</strong>：角质层具半透膜功能；成人每天经皮流失水分 240～480ml（不显性出汗）；角质层全部丧失时流失增加 10 倍以上（如重症药疹）。</li>
+</ul>
+<h2>第二节 皮肤的吸收功能</h2>
+<p>经皮吸收是皮肤局部治疗的理论基础。主要途径为角质层，其次为毛囊、皮脂腺和汗腺。</p>
+<ul>
+<li><strong>结构与部位</strong>：与角质层厚度、完整性、通透性有关；吸收能力 阴囊＞前额＞大腿屈侧＞上臂屈侧＞前臂＞掌跖；角质层破坏时吸收增强，须防药物过量。</li>
+<li><strong>角质层水合程度</strong>：水合程度越高吸收越强；封包后药物吸收可增高 100 倍，用于治疗肥厚性皮损。</li>
+<li><strong>理化性质</strong>：全身皮肤吸氧量约为肺的 1/160；脂溶性物质易吸收，强弱顺序 羊毛脂＞凡士林＞植物油＞液状石蜡；可吸收汞、铅、砷、铜等重金属及细颗粒物（PM）；分子量与吸收无明显相关；浓度与吸收率成正比，但苯酚高浓度使角蛋白凝固反而降低通透性；剂型：粉剂、水溶液难吸收，霜剂少量，软膏、硬膏促吸收，促渗剂可显著提高吸收。</li>
+<li><strong>环境因素</strong>：温度升高（血管扩张、血流加快）、湿度增大（水合增加）均增强吸收。</li>
+<li><strong>病理情况</strong>：皮肤充血、理化损伤及皮肤病均影响经皮吸收。</li>
+</ul>
+<h2>第三节 皮肤的感觉功能</h2>
+<ul>
+<li><strong>单一感觉</strong>：触觉、痛觉、压觉、冷觉、温觉；<strong>复合感觉</strong>：潮湿、坚硬、柔软、粗糙、光滑等；另有形体觉、两点辨别觉、定位觉。</li>
+<li><strong>痒觉（瘙痒）</strong>：引起搔抓欲望的不愉快感觉，属皮肤黏膜特有感觉；机制未明，组织学尚未发现专门的痒觉感受器。</li>
+<li>离子通道（TRPV1、PIEZO）参与疼痛、瘙痒和触觉感知。</li>
+</ul>
+<h2>第四节 皮肤的分泌和排泄功能</h2>
+<p><strong>外泌汗腺</strong>：外界温度＞31℃出现显性出汗，＜31℃为不显性出汗；精神紧张致掌跖、前额出汗为精神性出汗；进食辛辣热烫食物致口周、鼻、面、颈、背出汗为味觉性出汗。汗液无色透明、酸性（pH 4.5～5.5），大量出汗时 pH 约 7.0；水分占 99%，其余 1%（无机离子、乳酸、尿素等）。
+<strong>顶泌汗腺</strong>：青春期分泌旺盛，情绪激动、温度增高时增加；新分泌汗液无味，经细菌酵解产生臭味；可分泌有色物质致色汗症。
+<strong>皮脂腺</strong>：皮脂含角鲨烯、蜡脂、甘油三酯及胆固醇酯；雄激素促进皮脂腺细胞分裂、体积增大、皮脂合成增加；雌激素抑制分泌。</p>
+<h2>第五节 皮肤的体温调节功能</h2>
+<p>外周温度感受器感受环境温度→下丘脑；中枢信息通过血管舒缩、寒战或出汗调节体温。冷应激时交感兴奋、血管收缩、动静脉吻合关闭，散热减少；热应激时吻合开启、皮肤血流量增加，散热增加。四肢大血管通过浅静脉（体温升高时）与深静脉（体温降低时）回流调节散热。散热方式：辐射、对流、传导、汗液蒸发；环境温度过高时主要靠汗液蒸发。</p>
+<h2>第六节 皮肤的代谢功能</h2>
+<ul>
+<li><strong>糖代谢</strong>：糖原在胎儿期含量最高，成人明显下降；分布于角质形成细胞、外毛根鞘细胞、皮脂腺边缘基底细胞、汗管上皮细胞；表皮葡萄糖绝大多数经无氧糖酵解为乳酸，仅 2% 经三羧酸循环完全有氧代谢；真皮黏多糖以透明质酸、硫酸软骨素为主；甲亢使透明质酸、硫酸软骨素增加→黏液性水肿。</li>
+<li><strong>蛋白质代谢</strong>：纤维性蛋白（角蛋白、胶原蛋白、弹性蛋白）与非纤维性蛋白。角蛋白至少含 20 种上皮角蛋白和 10 种毛发角蛋白；真皮胶原主要为Ⅰ、Ⅲ型，网状纤维为Ⅲ型，基底膜带为Ⅳ、Ⅶ型。</li>
+<li><strong>脂类代谢</strong>：皮下组织以脂肪为主；类脂质包括磷脂、糖脂、胆固醇、固醇酯。由基底层至角质层，胆固醇、脂肪酸、神经酰胺逐渐增多，磷脂逐渐减少；表皮最丰富的必需脂肪酸为亚油酸和花生四烯酸，后者在日光作用下合成维生素 D；高脂血症可致皮肤黄瘤。</li>
+<li><strong>水和电解质代谢</strong>：水分主要分布于真皮，脱水时皮肤可提供水分的 5%～7%；钠、氯主要存在于细胞间液；急性湿疹、接触性皮炎时水钠增加，适当限盐有利于炎症消退；钾、钙、铜主要在细胞内，铜参与黑素形成和角蛋白形成。</li>
+</ul>
+<h2>第七节 皮肤的免疫功能</h2>
+<p>1986 年 Bos 提出皮肤免疫系统（skin immune system），含细胞成分与体液成分，包括固有免疫和获得性免疫。</p>
+<ul>
+<li><strong>细胞成分</strong>：角质形成细胞（合成分泌细胞因子、参与抗原提呈）、朗格汉斯细胞（抗原提呈、免疫监视）、淋巴细胞、内皮细胞、肥大细胞（真皮乳头血管周围，Ⅰ型超敏反应）、巨噬细胞（真皮浅层）、成纤维细胞。</li>
+<li>角质形成细胞表达 TLRs、NLRs 等模式识别受体，产生抗菌肽（LL37、β-防御素）、RNase 和 S-100；分泌 CXCL9～11、CXCL20、TNF、IL-1α、IL-1β、IL-6、IL-10、IL-18、IL-33 及干扰素；可表达 MHCⅡ类分子参与提呈。</li>
+<li>表皮内免疫细胞以朗格汉斯细胞为主，诱导 Th17、Th2，抑制自身免疫，诱导 Treg；真皮以 T 淋巴细胞为主；CD8⁺T 细胞识别 MHCⅠ类、CD4⁺T 细胞识别 MHCⅡ类，分化为 Th1、Th2、Th17、Tfh 及 Treg；记忆 T 细胞中的组织驻留记忆 T 细胞（TRM）介导持久保护性免疫并驱动炎症性皮肤病。</li>
+<li><strong>体液成分</strong>：细胞因子（白细胞介素、干扰素、集落刺激因子、肿瘤坏死因子、生长因子/转化生长因子、趋化因子六大类）、补体、免疫球蛋白、抗微生物肽（20 余种）、神经多肽（CGRP、P 物质、神经激酶 A）。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch04">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第一篇 · 总论</div>
+<h1>第四章 皮肤病和性病的临床表现</h1>
+</div>
+<div class="chapter-body">
+<p>临床表现包括症状（主观不适）与体征（客观可见或可触及的皮肤黏膜及附属器改变，即皮损），是诊断的主要依据。</p>
+<h2>第一节 皮肤病和性病的症状</h2>
+<ul>
+<li><strong>局部症状</strong>：瘙痒、疼痛、烧灼及麻木感等；<strong>全身症状</strong>：畏寒、发热、乏力、食欲减退、关节疼痛等。</li>
+<li><strong>瘙痒</strong>：皮肤病最常见的症状；可轻可重，持续性/阵发性/间断性，局限性/泛发性。常见于荨麻疹、慢性单纯性苔藓、湿疹、疥疮；恶性肿瘤、糖尿病、肝肾功能不全等系统性疾病也可伴发。</li>
+<li><strong>疼痛</strong>：常见于带状疱疹、疖、结节性红斑、淋病、生殖器疱疹；性质可为刀割样、针刺样、烧灼样，多局限于患处。</li>
+<li><strong>感觉异常</strong>：感觉减退、麻木感、蚁行感，见于中枢神经疾病、周围神经受损及心理障碍。</li>
+</ul>
+<h2>第二节 皮肤病和性病的体征</h2>
+<p>皮损分原发性和继发性，二者有时不能截然分开（如脓疱可为原发，也可继发于丘疹或水疱）。</p>
+<p><strong>（一）原发性皮损</strong>：由组织病理变化直接产生。</p>
+<ul>
+<li><strong>斑疹（≤1cm）/斑片（＞1cm）</strong>：皮肤黏膜局限性颜色改变，与皮面平齐、不可触及。</li>
+<li>红斑：真皮毛细血管扩张充血；炎症性（丹毒，皮温高、压之变白）与非炎症性（鲜红斑痣，皮温不高、压之褪色）。</li>
+<li>出血斑：红细胞外渗，压之不褪色；≤2mm 为瘀点，＞2mm 为瘀斑。</li>
+<li>色素沉着/色素减退（脱失）斑：压之不褪色，见于黄褐斑、花斑糠疹、白癜风。</li>
+<li><strong>丘疹</strong>：局限性、实质性、表浅隆起，直径≤1cm；形态扁平（扁平疣）、脐凹状（传染性软疣）、乳头状（寻常疣）；色紫红（扁平苔藓）、淡黄（黄瘤病）、黑褐（痣细胞痣）。可由细胞增殖（银屑病）、代谢产物聚积（皮肤淀粉样变）、炎症浸润（湿疹）引起。介于斑疹与丘疹之间者称斑丘疹；顶部有小水疱/小脓疱者称丘疱疹/丘脓疱疹。</li>
+<li><strong>斑块</strong>：局限性、实质性、表浅隆起，直径＞1cm；由丘疹扩大或融合而成，见于银屑病。</li>
+<li><strong>风团</strong>：真皮浅层水肿所致暂时性隆起皮损，红色或苍白色、周围有红晕；发生快、此起彼伏、数小时消退、不留痕迹，常伴瘙痒，见于荨麻疹。</li>
+<li><strong>水疱（≤1cm）/大疱（＞1cm）</strong>：局限性、隆起、含液体的腔隙性皮损；含血液者称血疱。<span class="star">★</span>按部位判疱壁：角质层下（疱壁薄、易干涸脱屑，白痱）；棘层（疱壁略厚、不易破，水痘、带状疱疹）；表皮下（疱壁厚、很少破溃，大疱性类天疱疮）。</li>
+<li><strong>脓疱</strong>：局限性、隆起、含脓液的腔隙性皮损；可由细菌（脓疱疮）或非感染性炎症（脓疱型银屑病）引起；周围常有红晕。</li>
+<li><strong>结节</strong>：实质性、深在性、可触诊；可隆起或不隆起；由炎性浸润（结节性红斑）、代谢产物沉积（结节性黄色瘤）、组织增生（皮肤纤维瘤、脂肪瘤）引起；可吸收消退或破溃成溃疡、愈后留瘢痕。</li>
+<li><strong>囊肿</strong>：具囊腔、含液体或细胞成分，位于真皮或更深，触之有囊性感；见于皮脂腺囊肿、毛鞘囊肿、表皮囊肿。</li>
+</ul>
+<p><strong>（二）继发性皮损</strong>：由原发皮损演变或搔抓、治疗不当所致。</p>
+<ul>
+<li><strong>糜烂</strong>：表皮或黏膜上皮部分/全部缺损的红色湿润创面，由水疱、脓疱破裂或浸渍表皮脱落所致；表浅，愈后不留瘢痕。</li>
+<li><strong>溃疡</strong>：皮肤黏膜全层缺损、累及部分真皮甚至皮下组织；基底常有坏死组织，边缘可陡直、倾斜或高起；<span class="star">★</span>因累及基底层，愈合慢且留瘢痕。</li>
+<li><strong>鳞屑</strong>：肉眼可见的角质堆积；糠秕状（花斑糠疹）、蛎壳状（银屑病）、大片状（剥脱性皮炎）。</li>
+<li><strong>浸渍</strong>：角质层吸收水分后表皮变软变白，常见于长时间浸水或潮湿部位，摩擦后易脱落形成糜烂面并继发感染。</li>
+<li><strong>裂隙（皲裂）</strong>：线状皮肤裂口，可深达真皮；因炎症、角化增厚或干燥致弹性降低，好发于掌跖、指（趾）及口角。</li>
+<li><strong>瘢痕</strong>：真皮及皮下组织损伤后新生结缔组织修复而成；增生性者隆起、光滑、无毛发、暗红略硬（烧伤瘢痕、瘢痕疙瘩）；萎缩性者略凹陷、表皮变薄、可见毛细血管扩张（红斑狼疮）。</li>
+<li><strong>萎缩</strong>：细胞及组织成分减少所致退行性变；表皮萎缩皮肤变薄、皮沟变浅或消失、羊皮纸样；真皮萎缩局部凹陷、毛发变细或消失；皮下组织萎缩局部明显凹陷。</li>
+<li><strong>痂</strong>：皮损表面浆液、脓液、血液与脱落组织或药物混合凝结；浆液性淡黄色、脓性黄绿色、血性暗红或黑褐色。</li>
+<li><strong>抓痕</strong>：线状或点状表皮或真皮浅层剥脱性缺损，由搔抓、划破或摩擦引起；表面可有渗出、血痂或脱屑，损伤深者留瘢痕。</li>
+<li><strong>苔藓样变</strong>：反复搔抓、摩擦致皮肤局限性增厚，皮嵴隆起、皮沟加深、界限清楚，常伴剧痒；见于慢性单纯性苔藓、慢性湿疹。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch05">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第一篇 · 总论</div>
+<h1>第五章 皮肤病和性病的辅助检查方法</h1>
+</div>
+<div class="chapter-body">
+<h2>第一节 皮肤组织病理学</h2>
+<p><strong>检查目的</strong>：①确定诊断（皮肤肿瘤必须病理确诊；病毒感染有特异性改变；深部真菌病、麻风可找病原体；皮肤淀粉样变等靠特殊染色）；②鉴别诊断（大疱性皮肤病、结缔组织病、红斑鳞屑性皮肤病）；③指导治疗（肿瘤分期、分级）。
+<strong>皮损选择</strong>：未经治疗的典型皮损；炎症性取充分发展皮损，大疱性/感染性取新发皮损；环状损害选边缘；结节取材达足够深度；应包括一小部分正常组织作对照；避免在腹股沟、腋窝、关节伸侧和面部取材。
+<strong>取材方法</strong>：手术法最常用（切缘锐利、沿皮纹、足够深大、避免挤压）；环钻法（小损害或表浅病变）；削切法（很少用，脂溢性角化病等表浅皮损）。
+<strong>标本处理</strong>：立即放入 10% 甲醛溶液（特殊时用 95% 乙醇），固定液体积达标本体积 10 倍以上，大肿瘤切分多块。任何切除肿物原则上均应送病理；取材前应拍照并详细填写申请单。</p>
+<p><strong>（一）表皮病变</strong></p>
+<ul>
+<li><strong>角化过度</strong>：角质层增厚；掌跖角化病、鱼鳞病、扁平苔藓。</li>
+<li><strong>角化不全</strong>：角质层残留细胞核，常伴颗粒层变薄或消失，提示表皮增生过快；银屑病、玫瑰糠疹、汗孔角化病。</li>
+<li><strong>角化不良</strong>：角质形成细胞未至角质层即过早角化；良性见于毛囊角化病、病毒感染；恶性最常见于鳞状细胞癌，同心性排列者称角珠。</li>
+<li><strong>颗粒层增厚</strong>：慢性单纯性苔藓、扁平苔藓。</li>
+<li><strong>棘层肥厚</strong>：常伴表皮突延长增宽；银屑病、慢性皮炎。</li>
+<li><strong>疣状增生</strong>：角化过度＋颗粒层增厚＋棘层肥厚＋乳头瘤样增生 4 者并存；寻常疣、疣状痣。</li>
+<li><strong>乳头瘤样增生</strong>：真皮乳头不规则向上增生；黑棘皮病、皮脂腺痣。</li>
+<li><strong>假上皮瘤样增生</strong>：棘层显著不规则肥厚、表皮突延伸至汗腺水平以下；慢性肉芽肿（寻常狼疮）、慢性溃疡边缘；需与高分化鳞癌鉴别。</li>
+<li><strong>细胞内水肿</strong>：细胞体积增大、胞质变淡；高度肿胀呈气球样变性，膨胀破裂形成多房性水疱称网状变性；病毒性皮肤病、接触性皮炎。</li>
+<li><strong>细胞间水肿（海绵形成）</strong>：细胞间隙增宽、间桥拉长；重度形成表皮内水疱；皮炎、湿疹。</li>
+<li><strong>棘层松解</strong>：细胞间失去粘连形成表皮内裂隙或水疱；天疱疮、毛囊角化病。</li>
+<li><strong>基底细胞液化变性</strong>：基底层空泡化、崩解，重者消失；伴噬黑素细胞浸润；扁平苔藓、红斑狼疮。黑素脱落被吞噬或游离于真皮上部称色素失禁。</li>
+<li><strong>Kogoj 微脓肿</strong>：颗粒层或棘层上部海绵形成基础上中性粒细胞聚集的多房性脓疱；<strong>Munro 微脓肿</strong>：角质层内中性粒细胞聚集；见于脓疱型银屑病等。</li>
+<li><strong>Pautrier 微脓肿</strong>：淋巴样细胞在表皮内或外毛根鞘聚集的细胞巢；原发性皮肤 T 细胞淋巴瘤。</li>
+</ul>
+<p><strong>（二）真皮及皮下组织病变</strong></p>
+<ul>
+<li><strong>纤维蛋白样变性</strong>：亮嗜伊红均质改变；红斑狼疮、皮肤血管炎。</li>
+<li><strong>嗜碱性变性</strong>：真皮上部结缔组织呈嗜碱性、与表皮间隔以境界带；光线性角化病。</li>
+<li><strong>黏液变性</strong>：胶原纤维束间黏多糖增多、HE 呈浅蓝色；胫前黏液水肿。</li>
+<li><strong>弹力纤维变性</strong>：弹力纤维断裂、破碎、聚集成团或消失；弹力纤维假黄瘤。</li>
+<li><strong>肉芽肿</strong>：以组织细胞为主的结节状病灶，含上皮样细胞、多核巨细胞、淋巴细胞等；结节病、结核、麻风、梅毒、深部真菌病。</li>
+<li><strong>渐进性坏死</strong>：结缔组织及血管失去正常着色但轮廓可见，边缘成纤维细胞/上皮样细胞呈栅栏状排列；环状肉芽肿、类脂质渐进性坏死、类风湿结节。</li>
+<li><strong>脂膜炎</strong>：皮下脂肪炎症、水肿、液化或坏死；分间隔性与小叶性。</li>
+</ul>
+<h2>第二节 皮肤影像学</h2>
+<ul>
+<li><strong>皮肤镜</strong>：20 世纪 50 年代出现，2000 年左右引入我国；光学放大＋浸润＋偏振技术，显示皮损表面及表皮下结构，是连接临床与组织病理的桥梁；术语分隐喻性与描述性（点、线、球、环、团块结构）；用于色素性皮肤病、炎症性皮肤病、毛发疾病、皮肤肿瘤。</li>
+<li><strong>RCM（皮肤反射式共聚焦显微镜）</strong>：基于光折射率差异呈灰度图像；深度 150～350μm 无创、在体、实时、动态三维成像；用于色素性疾病、炎症性皮肤病、皮肤肿瘤。</li>
+<li><strong>皮肤超声</strong>：高频超声观察皮损形状、大小、边界、深度及血流。</li>
+<li><strong>双光子显微镜</strong>：亚微米成像，双光子自发荧光＋二次谐波，对表皮细胞、弹力纤维、胶原纤维在体成像。</li>
+<li><strong>OCT（光学相干断层扫描）</strong>：非侵入光学相干原理，采集皮下断层图像并三维重建；用于恶性肿瘤及炎症性皮肤病。</li>
+<li><strong>Wood 灯（滤过紫外线）</strong>：波长 320～400nm。白癜风呈明亮蓝白色斑片、境界分明；黄癣暗绿色荧光；白癣亮绿色荧光；黑点癣无荧光；迟发性卟啉病尿液粉红或橙红色荧光；先天性卟啉病牙齿、尿、骨髓红色荧光；红细胞生成性原卟啉病强红色荧光。外用药（凡士林、水杨酸、碘酊）、化妆品、肥皂残留可产生假荧光，需鉴别。</li>
+</ul>
+<h2>第三节 实验室诊断方法</h2>
+<p><strong>（一）免疫组化技术</strong>：适用于大疱性皮肤病、结缔组织病等自身免疫性皮肤病、感染性皮肤病及皮肤肿瘤。</p>
+<ul>
+<li><strong>DIF（直接免疫荧光）</strong>：检测病变组织/细胞中抗体或补体；冰冻切片加荧光素标记抗人免疫球蛋白或抗 C3 抗体。<span class="star">★</span>天疱疮示棘细胞间 IgG、IgA 或 C3 网状沉积；基底膜带阳性见于红斑狼疮、大疱性类天疱疮；血管壁沉积见于血管炎、红斑狼疮。标本须用湿润生理盐水纱布包裹、4℃ 尽快送检。</li>
+<li><strong>IIF（间接免疫荧光）</strong>：检测血清循环自身抗体并测滴度；底物为正常人皮肤或鼠食管、肝；如抗核抗体、抗棘细胞桥粒抗体、抗基底膜带抗体。</li>
+<li><strong>ELISA</strong>：机制类似 IIF，以辣根过氧化物酶、碱性磷酸酶显色；用于肿瘤等诊断。</li>
+</ul>
+<p><strong>（二）真菌检查</strong></p>
+<ul>
+<li>标本：浅部取毛发、皮屑、甲屑、痂，用 75% 乙醇处理；深部取痰、尿、粪、脓液、分泌物、血液、穿刺液、活检组织，注意无菌。</li>
+<li><strong>直接涂片</strong>：最常用；加 10% 氢氧化钾溶液，酒精灯上稍加热溶解角质后镜检，查菌丝或孢子，不能确定菌种。</li>
+<li><strong>墨汁涂片</strong>：查隐球菌及其他有荚膜孢子。</li>
+<li>染色：革兰染色（白念珠菌、孢子丝菌）、瑞氏染色（组织胞浆菌）、PAS 染色（多数真菌红色）、荧光染色可提高诊断率。</li>
+<li><strong>培养</strong>：提高检出率并确定菌种；接种葡萄糖蛋白胨琼脂，室温或 37℃ 培养 1～3 周，依菌落及镜下形态鉴定，必要时用特殊培养基、生化反应或分子生物学方法。</li>
+</ul>
+<p><strong>（三）性病检查</strong></p>
+<ul>
+<li><strong>淋球菌</strong>：男性尿道 2～4cm、女性宫颈 1～2cm 取分泌物；涂片革兰染色油镜见多形核细胞内、成双排列肾形革兰阴性双球菌；培养用血琼脂或巧克力琼脂，5%～10%CO₂、37℃ 24～48 小时，菌落 0.5～1mm；氧化酶或糖发酵试验证实。男急性尿道炎涂片阳性率＞95%，女性宫颈涂片仅 50%～60%；<span class="star">★</span>培养为“金标准”（特异性 100%，敏感性 85%～95%）。男性最好清晨首次排尿前或排尿后数小时取材。</li>
+<li><strong>衣原体</strong>：细胞培养（McCoy 单层细胞，37℃ 吸附 2 小时，培养 3～4 天，碘染色包涵体棕黑色、吉姆萨染色红色）；C-C 快速法（质控窗与结果窗各一条蓝带为阳性，阴性不能完全排除）；免疫荧光法（原体颗粒针尖大小明亮绿色荧光）。</li>
+<li><strong>支原体</strong>：中段尿离心（2 000r/min，10 分钟）取沉渣；5%～10%CO₂、37℃ 培养 24～72 小时，由黄色变粉红色可能有解脲支原体；固体培养基见“油煎蛋”状菌落。</li>
+<li><strong>梅毒螺旋体直接检查</strong>：暗视野显微镜（折光性强，沿纵轴旋转伴轻度前后运动）；镀银染色棕黑、吉姆萨桃红、直接免疫荧光绿色；适用于硬下疳、扁平湿疣等早期梅毒。</li>
+<li><strong>RPR</strong>：非梅毒螺旋体抗原血清试验，针对心磷脂-胆固醇-卵磷脂抗原；用于筛查和疗效判断；旋转 8 分钟出现黑色凝聚颗粒为阳性；定量作 1∶1～1∶32 稀释。同类有 VDRL、USR、TRUST。敏感性高、特异性低；阳性且临床符合可初步诊断，滴度与活动性相关，用于观察疗效、判断复发及再感染。假阴性见于硬下疳出现后 2～3 周内、感染后立即治疗、晚期梅毒及前带现象；假阳性见于自身免疫病、麻风、海洛因成瘾、少数孕妇及老人。<span class="star">★</span>前带现象：二期梅毒抗体滴度过高干扰凝集致假阴性，稀释血清后转阳。</li>
+<li><strong>TPPA</strong>：梅毒螺旋体抗原血清试验，检测抗螺旋体抗体（IgG），为确诊试验、定性试验；阳性多终身存在，不能判断疗效或复发。同类有 TPHA、FTA-ABS。假阴性见于感染不足 4 周；假阳性少见（其他螺旋体感染、疟疾、麻风）。</li>
+<li><strong>醋酸白试验</strong>：5% 冰醋酸外涂 2～5 分钟后皮损变白、周围正常组织不变色为阳性，可初步诊断尖锐湿疣。</li>
+<li><strong>毛滴虫</strong>：分泌物混于温生理盐水立即低倍镜检，可见波状运动。</li>
+</ul>
+<p><strong>（四）蠕形螨、疥螨、阴虱检查</strong>：蠕形螨用挤刮法（鼻、颊、颧）或透明胶带法；疥螨取指缝、手腕屈侧、乳房下未搔抓的丘疱疹/水疱/隧道，挑取隧道盲端灰白色小点或矿物油刮取 6～7 次镜检；阴虱取阴毛用 75% 乙醇或 5%～10% 甲醛固定，滴 10% 氢氧化钾后镜检。
+<strong>（五）分子生物学</strong>：PCR 选择性扩增特异性核酸（如 16S rDNA、18S rDNA 鉴定细菌、真菌种属），用于感染性及遗传性皮肤病；基因芯片（DNA 微阵列）检测基因表达。</p>
+<h2>第四节 变应原检测</h2>
+<p><strong>斑贴试验</strong>：检测迟发型（Ⅳ型）超敏反应的主要方法；适用于接触性皮炎、职业性皮炎、化妆品皮炎。贴于背部脊柱两侧或前臂屈侧，48～72 小时后去除，去除后半小时第一次判读、24～48 小时第二次判读。结果：无反应（-）；轻度红斑（±）；红斑、浸润及少量丘疹（+）；红斑、浸润、丘疹、水疱（++）；明显红斑浸润、聚合性水疱或大疱（+++）；边界清楚褶皱样干燥脱屑、可有脓疱或坏死为刺激性反应。<span class="star">★</span>去除后原发刺激反应逐渐减弱，超敏反应仍可增强；假阴性与试剂浓度低、接触时间短有关。
+<strong>点刺试验</strong>：适用于荨麻疹、特应性皮炎、药疹等速发型（Ⅰ型）超敏反应；前臂屈侧，5～10 分钟拭去试液，20～30 分钟判读；与组胺（阳性对照）相似为（+++），更强（++++），较弱依次（++）、（+），与生理盐水相同为（-）。
+<strong>皮内试验</strong>：可测速发型超敏反应，是目前最常用于检测药物速发型超敏反应的方法，原理、适应证同点刺试验。</p>
+</div>
+</section><section class="chapter" id="ch10">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第十章 病毒性皮肤病</h1>
+</div>
+<div class="chapter-body">
+<p><strong>总论</strong></p>
+<ul>
+<li>按核酸分 DNA 病毒（疱疹病毒、痘病毒、乳多空病毒）与 RNA 病毒（麻疹、风疹、肠道病毒、HIV）；亲嗜性：HPV 嗜表皮，疱疹病毒嗜神经及表皮，麻疹、肠道病毒泛嗜性。</li>
+<li>临床三型：<strong>水疱型</strong>（单纯疱疹、带状疱疹）、<strong>新生物型</strong>（疣）、<strong>发疹型</strong>（麻疹、风疹）。</li>
+</ul>
+<h2>第一节 单纯疱疹</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>由单纯疱疹病毒（HSV）引起，以<strong>簇集性水疱</strong>为特征，自限性但<strong>易复发</strong>，是全球流行最广的感染性疾病之一。</li>
+</ul>
+<p><strong>病因与发病机制</strong> <span class="star">★</span></p>
+<ul>
+<li>HSV 为 DNA 病毒，分 <strong>HSV-1</strong>、<strong>HSV-2</strong>，基因组同源性 47%～50%；存在于疱液、口鼻及生殖器分泌物。抵抗力弱：<strong>56℃ 30 分钟、紫外线 5 分钟、乙醚</strong>均可灭活。</li>
+<li>HSV-1 初发多见于 <strong>5 岁以下幼儿</strong>，经接吻/密切接触，引起<strong>生殖器以外</strong>皮肤黏膜感染；HSV-2 多见于成人，经性接触，引起<strong>生殖器</strong>感染。</li>
+<li><strong>潜伏复发机制</strong>：病毒局部增殖→沿神经末梢上行至<strong>神经节长期潜伏</strong>→诱因（疲劳、刺激、系统疾病）激活→沿<strong>神经轴索</strong>移行至神经末梢分布上皮→复发。两型有部分交叉免疫，<strong>血清抗体不能阻止复发</strong>。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>潜伏期 <strong>2～12 天，平均 6 天</strong>；分初发型（皮损广、症状重、病程长）和复发型。</li>
+<li>初发型：</li>
+<li><strong>疱疹性龈口炎</strong>：最常见，多 HSV-1，<strong>1～5 岁儿童</strong>，好发口腔、牙龈、舌、硬腭、咽；群集小水疱迅速破溃为表浅溃疡，疼痛明显，可伴发热、咽痛、淋巴结肿痛；病程 <strong>1～2 周</strong>。</li>
+<li><strong>新生儿单纯疱疹</strong>：<strong>70% 为 HSV-2</strong>，多经产道感染，生后 <strong>5～7 天</strong>发病；皮肤、口腔黏膜、结膜水疱、糜烂；分皮肤-眼-口腔局限型、中枢神经系统型、播散型，后两型凶险。</li>
+<li><strong>疱疹性湿疹（Kaposi 水痘样疹）</strong>：原有皮肤病（特应性皮炎）基础上感染 HSV-1，密集<strong>脐窝状水疱</strong>。</li>
+<li><strong>接种性疱疹</strong>：限于接触部位；手指者呈深在疼痛性水疱，称<strong>疱疹性瘭疽</strong>。</li>
+<li>复发型：<strong>同一部位反复发作</strong>，好发口周、鼻周、外阴、口腔黏膜；早期灼热→红斑、簇集丘疹水疱→破溃、糜烂、结痂；病程 <strong>1～2 周</strong>。</li>
+<li>生殖器疱疹（GH）：性传播疾病，见第二十九章。</li>
+</ul>
+<p><strong>辅助检查</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>病毒培养为“金标准”</strong>；PCR 测 HSV-DNA 灵敏特异。</li>
+<li><strong>Tzanck 涂片</strong>：多核巨细胞及核内嗜酸性包涵体。</li>
+<li>IgM 有辅助价值；<strong>IgG 价值不大</strong>（用于流行病学）。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>簇集性水疱、好发<strong>皮肤黏膜交界处</strong>、易复发。</li>
+<li>鉴别：带状疱疹、脓疱疮、手足口病。</li>
+</ul>
+<p><strong>治疗与预防</strong></p>
+<ul>
+<li>原则：缩短病程、防继发感染和播散、减少复发。</li>
+<li>初发型：阿昔洛韦/伐昔洛韦/泛昔洛韦，疗程 <strong>7～10 天</strong>。</li>
+<li>复发型：<strong>间歇疗法</strong>，<strong>前驱症状或皮损出现 24 小时内</strong>开始，疗程 <strong>5 天</strong>；频繁复发（<strong>1 年 ≥6 次</strong>）用持续抑制疗法。</li>
+<li>严重/泛发：静滴阿昔洛韦 <strong>5～7 天</strong>；新生儿早期大剂量阿昔洛韦降低病死率。</li>
+<li>局部：抗病毒（阿昔洛韦、喷昔洛韦乳膏）、收敛（炉甘石洗剂）、继发感染用夫西地酸/莫匹罗星；龈口炎保持口腔清洁、含漱。</li>
+</ul>
+<h2>第二节 水痘和带状疱疹</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>VZV 感染：<strong>原发为水痘</strong>，<strong>潜伏于神经节的病毒再活化引起带状疱疹</strong>。</li>
+</ul>
+<p><strong>病因与发病机制</strong> <span class="star">★</span></p>
+<ul>
+<li>VZV 为 DNA 病毒，<strong>人是唯一宿主</strong>，经飞沫和/或接触传播。</li>
+<li>水痘：上呼吸道黏膜增殖→<strong>第一次病毒血症</strong>→网状内皮系统复制→<strong>第二次病毒血症</strong>→表皮黏膜上皮空泡变性。</li>
+<li>带状疱疹：水痘后病毒潜伏于<strong>脊髓后根神经节或脑神经节</strong>；高龄、疲劳、恶性肿瘤、免疫抑制剂等致抵抗力下降时激活，沿<strong>感觉神经轴索下行</strong>至支配区皮肤复制产生水疱，<strong>受累神经炎症、坏死产生神经痛</strong>；痊愈后免疫较持久，<strong>一般不再复发</strong>。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li><strong>水痘</strong>：儿童多见，平均潜伏期 <strong>14 天</strong>；先于头面部→躯干、四肢近端，<strong>向心性分布</strong>，可累及黏膜；红斑→丘疹→丘疱疹→水疱→脓疱，<strong>1～2 周结痂</strong>；可发热、头痛，重者并发肺炎、脑炎。</li>
+<li><strong>带状疱疹</strong> <span class="star">★</span>：</li>
+<li>前驱乏力、低热、纳差，患处灼热或<strong>神经痛</strong>，触觉敏感。</li>
+<li>好发依次：<strong>肋间神经、颈神经、三叉神经、腰骶神经</strong>支配区。</li>
+<li>红斑→粟粒至黄豆大丘疹，<strong>簇状而不融合</strong>→水疱，疱壁紧张发亮、疱液澄清、周围红晕，<strong>各簇间皮肤正常</strong>。</li>
+<li><strong>沿周围神经呈带状排列，多单侧，一般不超过正中线</strong>；<strong>ZAP 为特征之一</strong>，老年更重；病程约 <strong>2 周</strong>，愈后留暂时性淡红斑或色素沉着。</li>
+<li>类型：<strong>无疹型</strong>（仅皮区痛）、<strong>顿挫型</strong>（仅红斑丘疹无水疱）、大疱型、出血型、坏疽型。</li>
+<li><strong>眼带状疱疹</strong>：侵犯三叉神经眼支，疼痛剧烈，可致溃疡性角膜炎、视力受损，眼底受累可致<strong>急性视网膜坏死（ARN）</strong>。</li>
+<li><strong>耳带状疱疹</strong>：侵犯面神经、听神经，耳痛及外耳道疱疹；出现<strong>面瘫、耳痛、外耳道疱疹三联征 = Ramsay-Hunt 综合征</strong>。</li>
+<li><strong>播散性带状疱疹</strong>：皮节外全身水痘样疹，伴高热等中毒症状，见于抵抗力严重低下者。</li>
+<li><strong>ZAP 分两段</strong>：急性期疼痛（发病至皮损愈合）；<strong>PHN 指皮损愈合后 1 个月及以上仍持续的疼痛</strong>，多为神经病理性。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>典型临床可诊断；不典型者 PCR 测疱液 VZV-DNA 或 ELISA 测特异性抗体。</li>
+<li>水痘鉴别：丘疹性荨麻疹、痒疹。</li>
+<li>带状疱疹前驱期仅有疼痛：疼痛与咳嗽、进食、排尿无关；头面部鉴别偏头痛、青光眼、脑卒中；胸部鉴别心绞痛、肋间神经痛、胸膜炎；腹部鉴别胆石症、胆囊炎、阑尾炎、胃穿孔；另与接触性皮炎、丹毒、虫咬皮炎、脓疱疮、大疱性类天疱疮鉴别。</li>
+</ul>
+<p><strong>治疗与预防</strong></p>
+<ul>
+<li><strong>VZV 疫苗属一级预防</strong>；隔离水痘患者为有效手段。</li>
+<li>水痘：自限性；<strong>出疹后 24～72 小时</strong>内抗病毒可减轻轻症、缩短病程；退热止痒，外用炉甘石洗剂，继发感染用抗生素。</li>
+<li>带状疱疹原则：促进皮损消退、缓解疼痛、改善生活质量。</li>
+<li><strong>抗病毒</strong>：早期足量，尤其 <strong>50 岁以上</strong>；<strong>发疹后 72 小时内</strong>开始，疗程 <strong>7～10 天</strong>；选阿昔洛韦、伐昔洛韦、泛昔洛韦、溴夫定或膦甲酸钠。</li>
+<li><strong>镇痛</strong>（全程）：急性期用 NSAIDs（布洛芬）、钠通道阻滞剂（利多卡因）；神经病理性用钙通道调节剂（加巴喷丁、普瑞巴林）、三环类（阿米替林）、阿片类（曲马多、吗啡、羟考酮）；顽固者神经阻滞、脉冲射频、神经电刺激。</li>
+<li><strong>糖皮质激素</strong>：早期合理应用可抑制炎症、减轻 ZAP，无禁忌老年患者口服中小剂量，疗程约 1 周。</li>
+<li>局部：干燥、消炎、防继发感染；未破用收敛剂及抗病毒膏，破溃或感染用抗菌药；红外线、氦氖激光可能有益。</li>
+</ul>
+<h2>第三节 疣</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>疣（verruca）为 HPV 感染皮肤黏膜引起的<strong>良性增生性损害</strong>，常见寻常疣、扁平疣、跖疣、尖锐湿疣。</li>
+<li>HPV 为 DNA 病毒，经<strong>微小破损</strong>入上皮细胞（尤其<strong>基底层</strong>）复制增殖；传染源为患者及带病毒者，<strong>直接/间接接触</strong>传播；以 <strong>16～30 岁</strong>为主，外伤、免疫低下者易患。潜伏期 <strong>6 周至 2 年</strong>。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li><strong>寻常疣</strong>：俗称“刺瘊”，<strong>手部多见</strong>，皮肤损伤为诱因；黄豆大或更大灰褐色、棕色或皮色丘疹，表面粗糙、质硬、乳头瘤样增生；甲周疣、甲下疣、<strong>丝状疣</strong>（细长突起伴顶端角化，好发颈、额、眼睑、腋下）、指状疣（头皮、趾间）；<strong>5 年自然清除率 90%</strong>。</li>
+<li><strong>跖疣</strong>：足底，掌跖部多见；外伤、摩擦、多汗为诱因；初为细小发亮丘疹→淡黄或褐黄色<strong>胼胝样斑块/扁平丘疹</strong>，边缘绕以<strong>角质环</strong>；去角质见<strong>角质软芯</strong>及毛细血管破裂出血形成的<strong>小黑点</strong>；多个软芯称<strong>镶嵌疣</strong>；皮肤镜见中央褐色或黑褐色线状/点状出血；可痛或无症。</li>
+<li><strong>扁平疣</strong>：儿童青少年，好发<strong>颜面、手背、前臂</strong>暴露部位；米粒至黄豆大<strong>扁平隆起性丘疹</strong>，圆形或椭圆，光滑质硬，肤色或淡褐色；骤然出现、数目多而密集；<strong>搔抓后沿抓痕串珠状排列 = 自体接种反应</strong>；慢性，可自行消退，可复发。</li>
+<li>生殖器疣（尖锐湿疣，CA）：性传播疾病，见第二十九章。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li>共同特征：<strong>颗粒层、棘层上部细胞空泡化</strong>，电镜见<strong>核内病毒颗粒</strong>；伴角化过度、棘层肥厚、乳头瘤样增生。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>病史+典型皮损；皮肤镜、组织病理；组织中 <strong>HPV-DNA 可确诊</strong>。</li>
+<li><strong>跖疣与鸡眼、胼胝鉴别</strong>；<strong>扁平疣与扁平苔藓、脂溢性角化病鉴别</strong>。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>目标：去除疣体、消除亚临床感染、防复发；合并感染/炎症重者先控制；个体化并定期随访。</li>
+<li>毁损性：水杨酸、三氯醋酸外涂，手术、冷冻、激光、微波、光动力。</li>
+<li>细胞毒性：鬼臼毒素、博来霉素、氟尿嘧啶外用。</li>
+<li>免疫：咪喹莫特外用、干扰素外用或系统使用、温热疗法。</li>
+</ul>
+<h2>第四节 传染性软疣</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>传染性软疣由传染性软疣病毒（MCV）所致；<strong>双链 DNA 病毒，属痘病毒</strong>，<strong>MCV-1 最常见</strong>；<strong>人类唯一宿主</strong>；<strong>皮肤直接接触</strong>为主，也可性接触或间接接触（浴室设施）。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>多累及<strong>儿童、性活跃人群、免疫低下者</strong>；潜伏期 <strong>1 周至半年</strong>。</li>
+<li>典型皮损：直径 <strong>3～5mm 半球形丘疹</strong>，灰色或珍珠色，<strong>蜡样光泽</strong>，<strong>中央脐凹</strong>，内含乳白色干酪样<strong>软疣小体</strong>。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li>棘细胞胞质大量嗜酸性小包涵体，后可呈嗜碱性；发展完全者小叶变空呈<strong>中央火山口样</strong>；电镜见表皮内<strong>砖形痘病毒颗粒</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>典型临床可确诊，必要时病理；皮肤镜见脐凹伴白色至黄色多叶状无定形结构。</li>
+<li>儿童与<strong>幼年黄色肉芽肿、Spitz 痣</strong>鉴别；成人较大皮损与角化棘皮瘤、尖锐湿疣、皮肤附属器肿瘤、基底细胞癌鉴别。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>预防：幼儿园及公共场所物品消毒。</li>
+<li>局部治疗为主；<strong>疣体夹除术为有效方法</strong>（消毒后齿镊或弯血管钳夹破挤出内容物，外涂碘酊）；亦可激光、液氮冷冻；外用维 A 酸软膏、水杨酸、咪喹莫特（起效慢）；继发细菌感染先外用抗生素。</li>
+</ul>
+<h2>第五节 手足口病</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>由<strong>肠道病毒</strong>引起，以手、足、口腔皮损为特征；病毒属<strong>小 RNA 病毒</strong>；<strong>患儿和隐性感染者为主要传染源</strong>；<strong>密切接触</strong>为重要途径，也可经飞沫、污染水/食物；婴幼儿儿童普遍易感。</li>
+</ul>
+<p><strong>临床表现</strong> <span class="star">★</span></p>
+<ul>
+<li>多见于 <strong>2～10 岁</strong>，<strong>5 岁以下更常见</strong>；幼儿园、小学可流行；潜伏期平均 <strong>3～5 天</strong>，前驱低热、头痛、纳差。</li>
+<li>分五期：出疹期、神经系统受累期、心肺功能衰竭前期、心肺功能衰竭期、恢复期；多数仅出疹，少数（尤其 <strong>3 岁以下</strong>）可伴中枢神经损害、肺水肿、循环障碍。</li>
+<li>典型皮损：<strong>感染 1～3 天后</strong>红色斑疹→直径 <strong>2～4mm</strong> 水疱，<strong>疱壁薄、疱液清亮、周围红晕</strong>，破溃形成灰白色糜烂面或浅溃疡。</li>
+<li>可同时累及手、足、口腔，也可不全表现，<strong>口腔受累最多见（90% 以上）</strong>；病程约 <strong>1 周</strong>，愈后极少复发。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>临床诊断：流行季节、托幼机构流行、学龄前儿童、接触史 + 典型表现（部分仅脑炎/脑膜炎，需病原学）。</li>
+<li>确诊（之一）：①<strong>CV-A16、EV-A71</strong> 等特异性核酸阳性；②分离鉴定出 CV-A16、EV-A71 或其他肠道病毒；③急性期特异性 IgM 阳性；④恢复期中和抗体较急性期<strong>升高 4 倍及以上</strong>。</li>
+<li>鉴别：多形红斑、疱疹性咽峡炎、水痘、丘疹性荨麻疹。</li>
+</ul>
+<p><strong>预防与治疗</strong></p>
+<ul>
+<li>及时隔离患者，重视手卫生，阻断传播。</li>
+<li>对症、支持为主：口腔用溃疡涂膜剂或利多卡因液漱口；皮损外用炉甘石洗剂；重症采取抢救措施。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch11">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第十一章 细菌性皮肤病</h1>
+</div>
+<div class="chapter-body">
+<p><strong>总论</strong></p>
+<ul>
+<li>正常皮肤菌群靠生态学竞争及水解皮脂产生脂肪酸保护皮肤，平衡破坏即致病。</li>
+<li><strong>球菌性</strong>（葡萄球菌、链球菌）多在正常皮肤发生，称<strong>原发感染</strong>（脓疱疮、疖、痈）；<strong>杆菌性</strong>分<strong>特异性感染</strong>（皮肤结核、麻风）与<strong>非特异性感染</strong>（变形杆菌、假单胞菌等，多在原皮肤病基础上发生，称<strong>继发感染</strong>）。</li>
+</ul>
+<h2>第一节 脓疱疮</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>脓疱疮（impetigo）为<strong>金黄色葡萄球菌</strong>和/或<strong>乙型溶血性链球菌</strong>所致急性化脓性感染，以金葡菌为主；<strong>高温、多汗、皮肤浸渍</strong>促发，搔抓破坏屏障；直接接触或<strong>自身接种</strong>传播，侵犯表皮。</li>
+<li><strong>凝固酶阳性、噬菌体Ⅱ组 71 型金葡菌</strong>产生<strong>表皮剥脱毒素</strong>→毒血症、泛发性表皮松解坏死；重者菌血症/败血症、骨髓炎、肺炎；少数诱发肾炎或风湿热。</li>
+</ul>
+<p><strong>临床表现（分型）</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>接触传染性脓疱疮</strong>（寻常型）：传染性强，幼儿园流行；好发<strong>面部等暴露部位</strong>；红斑/丘疹→脓疱，红晕明显，疱壁薄易破溃，脓液干燥成<strong>蜜黄色厚痂</strong>；搔抓致扩散融合；痂 <strong>6～10 天</strong>脱落，<strong>不留瘢痕</strong>；重者全身中毒、淋巴结炎、败血症或急性肾小球肾炎。</li>
+<li><strong>深脓疱疮（臁疮）</strong>：溶血性链球菌，营养不良儿童/老人；好发<strong>小腿或臀部</strong>；向深部发展，<strong>蛎壳状黑色厚痂</strong>，周边红肿；去痂见<strong>边缘陡峭的碟状溃疡</strong>；疼痛；病程 <strong>2～4 周或更长</strong>。</li>
+<li><strong>大疱性脓疱疮</strong>：<strong>噬菌体Ⅱ组 71 型金葡菌</strong>；儿童、HIV 感染者；好发面、躯干、四肢；迅速成大疱，疱液先清后浊、疱壁先紧张后松弛，直径约 <strong>1cm</strong>，<strong>半月状积脓</strong>，红晕不明显；留暂时性色素沉着。</li>
+<li><strong>新生儿脓疱疮</strong>：新生儿大疱性脓疱疮，起病急、传染性强；多发大脓疱，<strong>尼氏征阳性</strong>；高热，易并发败血症、肺炎、脑膜炎。</li>
+<li><strong>SSSS（葡萄球菌烫伤样皮肤综合征）</strong>：同型金葡菌<strong>表皮剥脱毒素</strong>所致，<strong>5 岁内</strong>婴幼儿；病前多有上呼吸道或皮肤、鼻咽化脓感染；皮损<strong>自口周、眼周</strong>迅速波及躯干四肢；大片红斑上<strong>松弛性水疱、尼氏征阳性</strong>，剥脱后<strong>烫伤样外观</strong>；手足<strong>手套、袜套样剥脱</strong>，口周<strong>放射状裂纹</strong>，<strong>无口腔黏膜损害</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>病史+表现+细菌学（脓液培养、药敏）并分型；与<strong>丘疹性荨麻疹、水痘</strong>鉴别；<strong>SSSS 与中毒性表皮坏死松解症</strong>鉴别。</li>
+</ul>
+<p><strong>预防与治疗</strong></p>
+<ul>
+<li>隔离患儿、消毒衣物环境；清洁皮肤、治疗瘙痒性皮肤病、防损伤；局部治疗为主，泛发或重症辅以系统治疗。</li>
+<li>局部：<strong>杀菌、消炎、干燥</strong>；未破用炉甘石洗剂；大脓疱抽液；破溃用 <strong>1∶5 000 高锰酸钾液或 0.5% 新霉素溶液</strong>湿敷后外用抗生素；SSSS 加强眼、口腔、外阴护理。</li>
+<li>系统：尽早用金葡菌敏感抗生素（必要时按药敏）；注意水电解质平衡，必要时输血浆或静注人免疫球蛋白。</li>
+</ul>
+<h2>第二节 毛囊炎、疖和痈</h2>
+<p><strong>病因</strong></p>
+<ul>
+<li>累及<strong>毛囊及其周围组织</strong>的细菌感染；多为<strong>凝固酶阳性金葡菌</strong>，偶为表皮葡萄球菌、链球菌、假单胞菌，或糠秕马拉色菌性毛囊炎继发感染；诱因有高温、多汗、搔抓、慢性病、长期用糖皮质激素。</li>
+</ul>
+<p><strong>临床表现</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>毛囊炎</strong>：局限于<strong>毛囊口</strong>；好发头面、颈、臀、外阴；红色毛囊性丘疹→中央脓疱、周围红晕；成黄痂，<strong>痂脱一般不留瘢痕</strong>。特殊型：<strong>秃发性毛囊炎</strong>（头皮，留脱发瘢痕）、<strong>须疮</strong>（胡须部）、<strong>瘢痕疙瘩性毛囊炎</strong>（颈项部，乳头状增生或硬结）。</li>
+<li><strong>疖</strong>：<strong>毛囊深部及周围组织</strong>急性化脓性炎症；好发头面、颈、臀；毛囊性丘疹→基底浸润的<strong>质硬结节</strong>，红肿热痛→中央变软、波动感，顶部<strong>黄白色点状脓栓</strong>，脱落后排出脓血而愈；单发为主，<strong>多发、反复、经久不愈为疖病</strong>（见免疫力低下、饮酒、糖尿病）。</li>
+<li><strong>痈</strong>：<strong>多个疖聚集</strong>，深达皮下；好发颈、背、臀、大腿；初为<strong>弥漫性炎性硬块</strong>，紧张发亮、界限不清，迅速向周围及深部蔓延；化脓、中心软化坏死，表面<strong>多个脓头（脓栓）</strong>，脱落后留多个深在溃疡，<strong>外观如蜂窝状</strong>；可伴淋巴结肿大、全身中毒、败血症。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>病史、表现 + 革兰染色和细菌培养；与<strong>化脓性汗腺炎、白塞病</strong>的毛囊炎/疖肿样皮损鉴别。</li>
+</ul>
+<p><strong>预防与治疗</strong></p>
+<ul>
+<li>清洁皮肤、防外伤、增强免疫；疖病患者寻找并治疗基础病。</li>
+<li>局部为主：未成脓头时外用<strong>鱼石脂软膏、碘酊</strong>或莫匹罗星软膏。</li>
+<li>系统治疗指征：<strong>口鼻三角区或外耳道内</strong>毛囊炎、皮损大或反复发作、周围伴蜂窝织炎、局部治疗无效；选耐酶青霉素、头孢菌素、大环内酯或喹诺酮类，必要时按药敏。</li>
+</ul>
+<h2>第三节 丹毒和蜂窝织炎</h2>
+<p><strong>病因与发病机制</strong></p>
+<ul>
+<li><strong>丹毒</strong>：多由<strong>乙型溶血性链球菌</strong>引起，<strong>主要累及淋巴管</strong>；经皮肤黏膜微小损伤侵入；浅部真菌感染、小腿溃疡、慢性湿疹为诱因，抵抗力低下为促发因素。</li>
+<li><strong>蜂窝织炎</strong>：多由溶血性链球菌和金黄色葡萄球菌引起，少数为流感嗜血杆菌、大肠埃希菌、厌氧菌等；常继发于外伤、溃疡及局限性化脓感染。</li>
+</ul>
+<p><strong>临床表现</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>丹毒</strong>（erysipelas）：好发<strong>面部、小腿、足背</strong>，多<strong>单侧</strong>；起病急，前驱<strong>高热、寒战</strong>；典型为<strong>水肿性红斑，界限清楚，表面紧张发亮</strong>，迅速向四周扩大；可有淋巴结肿大及全身症状；<strong>4～5 天达高峰</strong>；消退后留轻度色素沉着及脱屑。</li>
+<li>分型：伴水疱/大疱/脓疱者为水疱型、大疱型、脓疱型；深达皮下并致坏疽为<strong>坏疽型</strong>；一边消退一边扩展呈岛屿状为<strong>游走型</strong>；同处多次反复为<strong>复发型</strong>。</li>
+<li>下肢反复发作→<strong>淋巴管受阻、淋巴回流不畅→组织增生肥厚→象皮肿样外观</strong>。</li>
+<li><strong>蜂窝织炎</strong>（cellulitis）：好发四肢、面部、外阴、肛周；<strong>弥漫性、水肿性、浸润性红斑，界限不清</strong>，皮温增高，中央红肿明显；重者深部化脓和组织坏死；急性期疼痛、高热、寒战，可有淋巴结炎甚至败血症；慢性期皮肤硬化萎缩，类似硬皮病。</li>
+<li>辅助检查：白细胞升高、中性粒细胞为主，可有核左移、中毒颗粒。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>典型表现+全身中毒症状+实验室检查；与<strong>接触性皮炎、类丹毒、癣菌疹</strong>鉴别。</li>
+</ul>
+<p><strong>预防与治疗</strong></p>
+<ul>
+<li>反复发作者寻找并处理附近慢性病灶（足癣、鼻窦炎、口腔炎症等）；以系统治疗为主，辅以局部治疗。</li>
+<li>系统：<strong>早期、足量、高效</strong>；<strong>首选青霉素</strong>，<strong>2～3 天</strong>体温恢复正常，但须<strong>持续用药 2 周左右</strong>防复发；过敏者用红霉素或喹诺酮类；蜂窝织炎进展快者选<strong>第二、三代头孢菌素</strong>，或喹诺酮类、新一代大环内酯类，必要时按药敏。</li>
+<li>局部：<strong>硫酸镁或呋喃西林溶液湿敷</strong>后外用抗生素；紫外线、微波、红外线有一定疗效；<strong>已成脓肿者切开排脓</strong>。</li>
+</ul>
+<h2>第四节 皮肤结核病</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>皮肤结核病（tuberculosis cutis）由<strong>结核分枝杆菌</strong>所致，<strong>人型</strong>为主，牛型及减毒牛型（卡介苗）偶可致病。</li>
+<li>途径：<strong>外源性</strong>（经皮肤黏膜微小损伤直接感染）；<strong>内源性</strong>（体内结核灶经血行、淋巴或直接扩散）；皮肤对结核菌产生免疫反应则形成<strong>结核疹</strong>。</li>
+<li>致病与细菌大量繁殖所致炎症、菌体成分毒性及超敏反应有关。</li>
+</ul>
+<p><strong>临床表现（分类）</strong> <span class="star">★</span></p>
+<ul>
+<li>四类：①外源性接种：原发性皮肤结核综合征、疣状皮肤结核；②内源性扩散/自身接种：瘰疬性皮肤结核、腔口部皮肤结核；③血行播散：寻常狼疮、急性粟粒性皮肤结核；④结核疹：硬红斑、丘疹坏死性结核疹、瘰疬性苔藓。</li>
+<li><strong>寻常狼疮</strong>：<strong>最常见</strong>；好发<strong>面部</strong>，其次颈、臀、四肢；初为鲜红或红褐色粟粒大结节，<strong>质软</strong>、稍隆起、表面薄嫩，<strong>探针贯通现象</strong>；<strong>玻片压诊呈棕黄色（苹果酱现象）</strong>；结节融合成大片红褐色浸润性损害，直径可达 <strong>10～20cm</strong>；可吸收或破溃成<strong>萎缩性瘢痕，瘢痕上再出现新皮损</strong>（特征）；病程数年至数十年。</li>
+<li><strong>疣状皮肤结核</strong>：多累及<strong>成年男性手背、指背</strong>及足、臀、小腿暴露部位；黄豆大紫红色质硬丘疹，<strong>单侧分布</strong>；扩大成斑块，表面粗糙呈<strong>疣状增生</strong>，沟纹相隔，挤压有脓液渗出；中央结痂脱落留<strong>萎缩性网状瘢痕</strong>；<strong>“三廓征” = 中央网状瘢痕 + 疣状边缘 + 四周红晕</strong>；病程数年至数十年。</li>
+</ul>
+<p><strong>辅助检查</strong></p>
+<ul>
+<li>组织病理：<strong>成群上皮样细胞和数量不等的多核巨细胞</strong>形成结核结节/结核样结节，中心可有<strong>干酪样坏死</strong>。</li>
+<li><strong>PPD 试验</strong>：阳性仅说明曾感染或接种卡介苗；<strong>强阳性提示体内可能存在活动性结核灶</strong>。</li>
+<li>胸部影像学；抗酸染色找菌，必要时培养或 PCR 检测结核菌 DNA。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>临床特点+组织病理；<strong>寻常狼疮与盘状红斑狼疮鉴别</strong>；<strong>疣状皮肤结核与疣状扁平苔藓、着色芽生菌病鉴别</strong>。</li>
+</ul>
+<p><strong>预防与治疗</strong></p>
+<ul>
+<li>治疗其他部位结核灶 + 易感人群普遍接种<strong>卡介苗</strong>为预防关键。</li>
+<li>原则：<strong>早期、足量、规则、联合及全程</strong>；通常 <strong>2～3 种</strong>药联合，疗程<strong>不少于 6 个月</strong>；常用异烟肼、乙胺丁醇、硫酸链霉素、利福平。</li>
+</ul>
+<h2>第五节 麻风</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>麻风（leprosy）由<strong>麻风分枝杆菌</strong>感染易感个体后选择性侵犯<strong>皮肤和外周神经</strong>、晚期可致残的慢性传染病，属法定<strong>丙类</strong>传染病；主要危害为<strong>延迟诊断所致畸残毁形</strong>及治疗中<strong>致死性药物超敏反应综合征</strong>。</li>
+</ul>
+<p><strong>病因与流行病学</strong></p>
+<ul>
+<li>麻风杆菌革兰阳性、抗酸染色红色，无鞭毛、荚膜、芽胞，<strong>至今无体外培养成功</strong>；抵抗力强，离体干燥后存活 <strong>2～9 天</strong>，<strong>煮沸 8 分钟或日光直射 2～3 小时</strong>丧失繁殖力。</li>
+<li>患者或带菌者为主要传染源，<strong>主要经飞沫传播</strong>，暴露人群发病<strong>不足 1%</strong>；易感性与 HLA-DR、NOD2、IL12、IL23R、TNF-α 等基因相关。</li>
+</ul>
+<p><strong>临床分型</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>5 级分类法（免疫光谱分类）</strong>：结核样型（TT，免疫强、菌少）—偏结核样型界线类（BT）—中间界线类（BB）—偏瘤型界线类（BL）—瘤型（LL，免疫弱、菌多）。</li>
+<li>菌量 <strong>LL＞BL＞BB＞BT＞TT</strong>；细胞免疫 <strong>TT＞BT＞BB＞BL＞LL</strong>；免疫增强时 BL→BB→BT，反之 BT→BB→BL。</li>
+<li>WHO 简化分类（依查菌及皮损数）：<strong>少菌型（PB）</strong>、<strong>多菌型（MB）</strong>。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li><strong>少菌型（PB）</strong>：查菌阴性，对应 TT、BT；皮损局限、<strong>一般 ≤5 处</strong>；典型为较大红色斑块，边界清或稍隆起，干燥粗糙，<strong>毳毛脱失</strong>，可覆鳞屑；大皮损周围常有小“卫星状”损害。</li>
+<li><strong>多菌型（MB）</strong>：查菌阳性，对应 BB、BL、LL。</li>
+<li>早期：浅色、浅黄或淡红斑，<strong>边界模糊</strong>，广泛<strong>对称</strong>分布于四肢伸侧、面部、躯干；浅感觉正常或稍迟钝，<strong>蚁行感</strong>；鼻黏膜充血、肿胀、糜烂。</li>
+<li>中期：皮损更广、浸润明显，可有结节；<strong>浅感觉障碍</strong>，四肢<strong>套状麻木</strong>，眉发脱落；周围神经普遍受累，运动障碍和畸形；足底营养性溃疡；淋巴结、肝、脾、睾丸受累。</li>
+<li>晚期：深在性弥漫浸润，暗红色结节，面部结节融合呈<strong>狮面</strong>（双唇肥厚、耳垂肿大）；眉发脱落；浅感觉及出汗障碍；面瘫、手足畸形、足底溃疡；睾丸萎缩。</li>
+<li><strong>麻风反应</strong>：<strong>Ⅰ型迟发型超敏反应</strong>或<strong>Ⅱ型免疫复合物反应</strong>，见于约 <strong>50%</strong> 患者；原皮损或神经炎加重，出现新皮损和神经损害，伴发热；发生于治疗前、中、愈后；<strong>是畸残毁形的主要原因</strong>；诱因有妊娠、感染、劳累、营养不良、外伤等。</li>
+</ul>
+<p><strong>辅助检查</strong></p>
+<ul>
+<li>组织液涂片抗酸染色：MB 更易查见抗酸杆菌。</li>
+<li>组织病理：<strong>TT</strong> 真皮小血管及神经周围上皮样细胞浸润，抗酸染色常阴性；<strong>LL</strong> 真皮内巨噬细胞肉芽肿、细胞内大量麻风杆菌，<strong>不侵犯真皮浅层，表皮与真皮间存在无浸润带</strong>。</li>
+<li>PCR 检测特异性 DNA 片段（SODA 或 85B）。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>依据：①皮损伴<strong>感觉障碍及闭汗</strong>；②<strong>外周神经粗大</strong>；③组织液涂片抗酸染色阳性；④特异性组织病理改变；⑤PCR 检测到特异性 DNA。<strong>符合前 4 条中 2 条及以上，或符合第 5 条即可确诊</strong>。</li>
+<li>鉴别：皮肤结核、着色芽生菌病、结节病、结节性红斑、原发性皮肤 T 细胞淋巴瘤等；感觉障碍与股外侧皮神经炎、多发性神经炎、面神经麻痹等鉴别。</li>
+</ul>
+<p><strong>预防与治疗</strong></p>
+<ul>
+<li><strong>联合化疗（MDT）</strong>：<strong>MB</strong> 用利福平+氯法齐明+氨苯砜，疗程 <strong>12 个月</strong>；<strong>PB</strong> 用利福平+氨苯砜，疗程 <strong>6 个月</strong>。</li>
+<li>氨苯砜可致致死性<strong>氨苯砜综合征</strong>；治疗前检测风险基因 <strong>HLA-B*13:01</strong> 可有效预防。</li>
+<li>完成治疗者每年 1 次临床及细菌学检查，<strong>至少随访 5 年</strong>。</li>
+<li><strong>麻风反应</strong>：<strong>首选糖皮质激素</strong>（系统用泼尼松，缓解后渐减量）；亦可用沙利度胺，控制后减至维持量；高危个体可化学预防。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch15">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第十五章 荨麻疹类皮肤病</h1>
+</div>
+<div class="chapter-body">
+<h2>第一节 荨麻疹</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>荨麻疹（urticaria）俗称"风疹块"，系皮肤黏膜因暂时性血管通透性增加而发生的局限性水肿。</li>
+</ul>
+<p><strong>病因</strong></p>
+<ul>
+<li>多数原因不明；部分有遗传易感性（"过敏体质"）。</li>
+<li>诱因：食物、药物（青霉素类、血清制剂、疫苗）、吸入及接触物（花粉、皮屑、尘螨）、物理因素（冷、热、日光、摩擦、压力）、感染（肝炎病毒、链球菌、真菌、寄生虫）、精神及内分泌因素；系统性红斑狼疮、恶性肿瘤、代谢障碍、自身免疫性甲状腺炎等可伴发。</li>
+</ul>
+<p><strong>发病机制</strong></p>
+<ul>
+<li>核心：肥大细胞等炎症细胞活化脱颗粒，释放组胺、5-羟色胺、细胞因子、趋化因子、前列腺素、白三烯等，致血管扩张、通透性增加、平滑肌收缩、腺体分泌增加。</li>
+<li>免疫性：多数为Ⅰ型超敏反应（IgE介导），少数为Ⅱ、Ⅲ、Ⅳ型；非免疫性：物理因素、毒性物质、补体、神经递质经受体-配体直接作用。</li>
+<li>Ⅰ型、Ⅱb型自身免疫及2型炎症亦可诱发；凝血异常、维生素D3缺乏与慢性荨麻疹相关。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>分自发性与诱导性两类；主要为风团及不同程度瘙痒，可伴血管性水肿。</li>
+<li><span class="star">★</span>急性自发性：风团和/或血管性水肿发作不足6周。起病急，先瘙痒后出现大小不等红色风团，圆形、椭圆形或不规则，可融合，表面凹凸不平呈橘皮样，可苍白；数分钟至数小时水肿减轻，皮损持续一般不超过24小时，消退不留痕迹，新风团此起彼伏。重者有心悸、烦躁、血压降低（过敏性休克）；胃肠道受累见恶心、呕吐、腹痛、腹泻；喉头、支气管受累见呼吸困难甚至窒息；感染者有寒战、高热、脉速等中毒症状。</li>
+<li><span class="star">★</span>慢性自发性：反复发作超过6周且每周发作2次以上。全身症状轻，风团时多时少，常达数月或数年；常与感染及系统性疾病有关；非甾体抗炎药、青霉素、ACEI、麻醉剂、乙醇可加重。</li>
+<li>诱导性荨麻疹：</li>
+<li>皮肤划痕症（人工荨麻疹）：划后数分钟沿划痕出现条状隆起，约半小时消退；迟发型6～8小时达高峰，持续不超过48小时；平均2～3年可自愈。</li>
+<li>冷接触性：家族性者常显遗传、罕见、可终生；获得性者常见，冷刺激后暴露部位风团，重者手麻、胸闷、心悸、腹痛、晕厥甚至休克，冷饮可致喉头水肿。</li>
+<li>日光性：日晒后数分钟暴露部位红斑风团，1～2小时消退；以300nm左右紫外线最敏感。</li>
+<li>延迟压力性：压力后0.5～24小时出现瘙痒、烧灼或疼痛性水肿性斑块，持续数日；好发于掌、跖、臀部等。</li>
+<li>热接触性：先天性（延迟性家族性热性，常显，幼年发病）43℃刺激后1～2小时出现，4～6小时高峰，持续12～14小时；获得性43℃数分钟即出现，持续约1小时。</li>
+<li>振动性：振动后数分钟局部水肿红斑，持续约30分钟。</li>
+<li><span class="star">★</span>胆碱能性：青年多见；运动、受热、情绪紧张、热饮或乙醇后深部温度上升，胆碱能神经释放乙酰胆碱。数分钟后出现1～3mm圆形丘疹性风团，周围红晕，躯干上部和肢体近心端，不融合；剧痒、麻刺或烧灼感；30～60分钟消退；可伴流涎、头痛、脉缓、瞳孔缩小、腹痛腹泻；1∶5 000乙酰胆碱皮试可现卫星状小风团。</li>
+<li>接触性：接触变应原后风团红斑；水源性：接触水部位即刻或数分钟后风团，与水温无关，躯干上半部，1小时内消退。</li>
+</ul>
+<p><strong>诊断和鉴别诊断</strong></p>
+<ul>
+<li>依据风团发生及消退迅速、消退不留痕迹诊断；病因难定，需详询病史，物理性者依赖特异性试验（如冰块试验）。</li>
+<li>与虫咬皮炎、荨麻疹性血管炎鉴别；腹痛腹泻者与急腹症、胃肠炎鉴别；高热中毒者考虑严重感染。</li>
+</ul>
+<p><strong>预防和治疗</strong></p>
+<ul>
+<li>原则：去除病因，抗过敏及对症。</li>
+<li>急性自发性：<span class="star">★</span>首选镇静作用较轻的第二代H1受体拮抗剂；维生素C、钙剂降低血管通透性并有协同作用；腹痛予解痉；脓毒血症或败血症立即系统用抗生素。</li>
+<li>严重者（休克、喉头水肿、呼吸困难）立即抢救：①0.1%肾上腺素皮下或肌注，必要时重复，心脏病、高血压慎用；②糖皮质激素肌注或静注（地塞米松、氢化可的松、甲泼尼龙），避免长期；③支气管痉挛严重静注氨茶碱；④喉头水肿呼吸受阻行气管切开，心跳呼吸骤停行心肺复苏。</li>
+<li>慢性自发性：首选第二代H1受体拮抗剂；无效可加量、换药或两种联用/交替，可联合第一代；难治性优先用生物制剂（IgE抑制剂奥马珠单抗）或免疫抑制剂（环孢素），也可用羟氯喹、雷公藤多苷；控制后维持并逐渐减量至停药。</li>
+<li>诱导性：在第二代H1受体拮抗剂基础上按型联合——划痕症加酮替芬；冷接触性加赛庚啶、多塞平或冷脱敏；胆碱能性行温度、运动脱敏或加酮替芬；日光性加羟氯喹、UVA或UVB脱敏；延迟压力性抗组胺疗效差，选糖皮质激素、氨苯砜或柳氮磺吡啶。</li>
+<li>感染相关者用抗生素；局部夏季用炉甘石洗剂、止痒液，冬季用止痒乳剂（苯海拉明霜），日光性可外用遮光剂。</li>
+</ul>
+<h2>第二节 血管性水肿</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>血管性水肿（angioedema）又称"巨大荨麻疹"，为皮下疏松组织或黏膜的局限性水肿；分获得性和遗传性，后者罕见。</li>
+</ul>
+<p><strong>病因和发病机制</strong></p>
+<ul>
+<li>遗传性：常染色体显性；C1酯酶抑制物（C1INH）减低、缺乏或无活性，致C1活化、C2分解出激肽，血管通透性升高；补体活化使C2、C4消耗下降。</li>
+<li>获得性：多见于过敏体质者；药物（卡托普利等ACEI）、食物、粉尘、吸入物及日光、冷热等为常见诱因。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>获得性：好发于眼睑、口唇、外阴等松弛部位及手足肢端；局限性肿胀，边界不清，肤色或淡红，表面光亮，有弹性感，多为单发；痒不明显；数小时至数天消退，不留痕迹，可反复；常并发荨麻疹；喉头水肿可致窒息死亡，消化道受累可有腹痛腹泻。</li>
+<li><span class="star">★</span>遗传性：儿童或少年起病，反复至中年甚至终身，中年后减轻；外伤或感染可诱发；累及3个部位：①皮下组织（面、手、上下肢、生殖器），非凹陷性水肿，常单发，不痒，1～5天消退；②腹腔脏器（胃、肠道、膀胱），类似急腹症，12～24小时消失；③上呼吸道，可致喉头水肿。</li>
+<li>遗传性分3型：Ⅰ型C1INH缺乏相关，最常见，C1INH形成不足，占85%；Ⅱ型遗传因子Ⅻ突变相关；Ⅲ型原因不明。</li>
+</ul>
+<p><strong>诊断和鉴别诊断</strong></p>
+<ul>
+<li>据典型表现诊断；发病年龄早且家族近半数成员发病者考虑遗传性；发作期C2、C4显著降低及血清C1INH降低有助诊断。</li>
+<li>单个损害需与虫咬症鉴别。</li>
+</ul>
+<p><strong>预防和治疗</strong></p>
+<ul>
+<li>获得性：原则同荨麻疹。</li>
+<li>遗传性：治疗困难，糖皮质激素通常无效；部分对桂利嗪有效；<span class="star">★</span>肾上腺素是发作期唯一暂时有效药物；一线长期预防用血浆来源C1酯酶抑制剂、拉那利尤单抗或贝罗司他；急性严重发作可用C1INH浓缩制剂或激肽释放酶抑制剂；择期手术（尤其头颈部）前静脉输注C1酯酶抑制剂。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch16">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第十六章 药疹</h1>
+</div>
+<div class="chapter-body">
+<p><strong>定义</strong></p>
+<ul>
+<li>药物引起的非治疗性反应统称药物不良反应；药疹（drug eruption）为其中一类，亦称药物性皮炎（dermatitis medicamentosa），系药物经口服、注射、吸入等途径进入人体后引起的皮肤黏膜炎症性皮损。</li>
+<li>皮损多样、轻重不一，重者多脏器损害甚至危及生命。</li>
+</ul>
+<h2>病因</h2>
+<ul>
+<li>个体因素：敏感性个体差异大，与遗传、酶缺陷、机体病理状态等有关。</li>
+<li>药物因素：理论上任何药物均可致病；常见抗生素、解热镇痛药、镇静催眠药、抗癫痫药、抗肿瘤药及其他（抗痛风药、抗甲状腺药、吩噻嗪类、异种血清制剂、疫苗）；生物制剂、小分子靶向药日益受关注。</li>
+</ul>
+<h2>发病机制</h2>
+<p><strong>超敏反应（多数）</strong></p>
+<ul>
+<li>特点：①仅少数过敏体质者；②有潜伏期且长短不一；③病情与药理毒理作用及剂量无关；④高敏状态可交叉过敏、多价过敏；⑤同种药物同一患者不同时期可发生不同类型药疹；⑥有自限性，停药后轻者好转；⑦抗过敏药及糖皮质激素有效。</li>
+<li>分型：Ⅰ型→荨麻疹型、血管神经性水肿、过敏性休克；Ⅱ型→血小板减少性紫癜型、药物性溶血性贫血、粒细胞减少；Ⅲ型→血管炎型、血清病样综合征。</li>
+<li><span class="star">★</span>Ⅳ型：Ⅳa（Th1、巨噬细胞）→肉芽肿；Ⅳb（Th2、嗜酸性粒细胞）→湿疹型药疹；Ⅳc（细胞毒T细胞）→TEN、接触性皮炎；Ⅳd（中性粒细胞）→AGEP。可两型以上同时参与。</li>
+</ul>
+<p><strong>非超敏反应（较少）</strong></p>
+<ul>
+<li>药理作用、过量与蓄积、药物代谢酶缺陷或抑制、药物不良反应及菌群失调、药物相互作用、激发原有皮肤病。</li>
+</ul>
+<h2>临床表现</h2>
+<ul>
+<li>分普通药疹（ordinary drug eruptions）与重症药疹（severe cutaneous adverse drug reactions，SCARs）。</li>
+</ul>
+<p><strong>普通药疹</strong></p>
+<ul>
+<li><span class="star">★</span>发疹型（麻疹型或猩红热型，exanthematous/morbilliform/scarlatiniform drug eruption）：最常见，约占90%；青霉素（尤其半合成）、磺胺类、解热镇痛类、巴比妥类；首次用药1～2周，再次数小时至3天。麻疹型：针尖至粟粒红色斑丘疹，密集对称，躯干为多，可有瘀点，瘙痒明显；猩红热型：弥漫性鲜红斑或米粒至豆大斑疹/斑丘疹，面颈向躯干四肢分布，1～4天遍布，皱褶及屈侧明显，可融合。半数以上病程1～2周，消退后糠状脱屑。</li>
+<li>荨麻疹型：约占5%；血清制品、呋喃唑酮、β-内酰胺类、NSAIDs；似急性荨麻疹但风团持续常＞24小时；可有血清病样症状（发热、关节痛、淋巴结肿大、蛋白尿）、血管性水肿、喉头水肿、过敏性休克。</li>
+<li><span class="star">★</span>固定型（fixed drug eruption）：解热镇痛类、磺胺类、巴比妥类、四环素类；首次1～2周，再次24小时内原部位复发；皮肤黏膜交界处（口腔、生殖器）约占80%；圆形/类圆形、边界清晰的水肿性暗紫红或鲜红斑，直径0.2cm至数厘米，常1个；重者水疱大疱；痛痒，无全身症状。</li>
+<li>紫癜型：抗生素、巴比妥类、利尿药；针尖至豆大可触性瘀点瘀斑，可伴风团血疱，对称下肢；重者关节肿痛、腹痛、血尿、便血。</li>
+<li>痤疮型：长期糖皮质激素、避孕药、碘剂、溴剂；毛囊性丘疹、丘脓疱疹，面及胸背；停药后可迁延数月。</li>
+<li>光感性：氯丙嗪、磺胺、四环素、补骨脂、吩噻嗪类、避孕药；光毒反应性（曝光后7～8小时，仅暴露部位似晒斑）、光变应性（湿疹样，非暴露部位也受累）。</li>
+<li>多形红斑型：磺胺、解热镇痛、巴比妥；约20%出现大疱、黏膜受累及发热，为重症多形红斑型药疹（EMM），归重症药疹。</li>
+</ul>
+<p><strong>重症药疹</strong></p>
+<ul>
+<li><span class="star">★</span>SJS/TEN：TEN又称大疱性表皮松解型药疹（drug-induced bullosa epidermolysis）；同一病谱，SJS表皮剥脱＜10%总体表面积，TEN＞30%，10%～30%为重叠。常见药：磺胺、解热镇痛、抗生素、巴比妥、卡马西平、别嘌醇、抗结核药；潜伏期4天至4周，可长达2个月。初始发热、眼部刺痛、吞咽疼痛（皮损前1～3天）；皮损先躯干后颈面及上肢近端；红斑、暗红或紫癜性斑疹→弥漫紫红/暗红/灰黑斑片，松弛性水疱、表皮松解，尼氏征阳性，烫伤样，触痛明显；口腔、眼、呼吸道、胃肠道黏膜受累；高热、恶心、腹泻、谵妄、昏迷。死因继发感染、肝肾衰竭、肺炎、电解质紊乱、毒血症、内脏出血；SJS死亡率约5%，TEN 20%～30%。</li>
+<li>药物超敏反应综合征（DHS）/DRESS：潜伏期2～6周（平均3周），可3个月；抗癫痫药、磺胺类，也见别嘌醇、硫唑嘌呤、甲硝唑、特比萘芬、米诺环素、钙通道阻滞剂；高热起病，皮疹迅速波及周身，可呈剥脱性皮炎/红皮病，亦见靶形损害、肿胀性红斑、水疱、无菌性脓疱、紫癜；<span class="star">★</span>面部水肿具特征性；可致急性重型肝炎、肝衰竭；停药仍迁延并可再加重，死亡率约10%。</li>
+<li>剥脱性皮炎型（红皮病型）：部分与DHS重叠；磺胺、巴比妥、抗癫痫、解热镇痛、抗生素；长期用药后，潜伏期4～6周，常继其他型药疹用药不当所致；弥漫潮红肿胀，面及手足重，可水疱糜烂渗出、黏膜受累；2～3周后红肿消退，大量鳞片状/落叶状脱屑，掌跖手套或袜套状剥脱，毛发甲脱落可再生；可伴支气管肺炎、肾衰竭、粒细胞缺乏。</li>
+<li>AGEP：90%由药物引起；急性发热性，潜伏期1～5天，自然病程≤15天；泛发性无菌性小脓疱+水肿性红斑，从面部、皱褶开始数小时波及周身；需与脓疱型银屑病鉴别；死亡率约1%。</li>
+<li>靶向药物皮肤反应：EGFR抑制剂（吉非替尼）发生率50%～90%，用药后1～3周，丘疹样脓疱疹最常见，可见甲沟炎、毛发改变、干燥瘙痒；多靶点TKI→手足皮肤反应（掌跖角化过度伴红斑），2～6周；ABL抑制剂（伊马替尼）→眶周面部水肿、流泪、结膜松弛；BRAF抑制剂（维罗非尼）→发疹性皮损、角化性鳞状细胞增生、光敏；阿法替尼、帕博利珠单抗可致SJS/TEN或DHS。</li>
+</ul>
+<h2>辅助检查</h2>
+<ul>
+<li>体内：皮肤试验（斑贴、点刺、皮内）；<span class="star">★</span>药物激发试验（消退后内服治疗量1/8～1/4或更小）有危险性，仅用于口服药所致轻型药疹且必须用该药者（抗结核、抗癫痫），速发型及重症禁用。</li>
+<li>体外：嗜碱性粒细胞脱颗粒试验、放射变应原吸附试验、组胺游离试验、淋巴细胞转化试验等，安全但结果常与临床不完全一致。</li>
+</ul>
+<h2>诊断和鉴别诊断</h2>
+<ul>
+<li>服药史+潜伏期+各型典型表现，排除类似皮肤病或发疹性传染病；药疹皮损颜色更鲜艳、瘙痒更明显、停药后渐好转；多种药物时结合既往史与用药关系综合判断。</li>
+<li>麻疹/猩红热型与麻疹、猩红热鉴别；大疱性表皮松解型与葡萄球菌烫伤样皮肤综合征鉴别；生殖器固定型破溃与生殖器疱疹、硬下疳鉴别。</li>
+</ul>
+<h2>预防和治疗</h2>
+<ul>
+<li>预防：详询过敏史、查看过敏记录卡；青霉素、血清制品、普鲁卡因做皮试并备急救药；避免滥用、减少品种；用药期间不明原因瘙痒或皮损立即停药就诊；<span class="star">★</span>别嘌醇（HLA-B<em>58:01）、卡马西平（HLA-B</em>15:02）用药前基因检测，阳性者避免使用。</li>
+<li>原则：停用诱发药，慎用结构相似药；多饮水或输液加速排出；分类治疗。</li>
+<li>普通药疹：抗组胺药、维生素C、钙剂，必要时小剂量泼尼松，好转后渐减量；红斑丘疹外用炉甘石或糖皮质激素霜，糜烂渗出湿敷、氧化锌油。</li>
+<li>重症药疹：</li>
+<li><span class="star">★</span>及早足量糖皮质激素：足量者3～5天控制，不满意加量；控制（无新发、体温下降）后渐减量。</li>
+<li>防治继发感染：关键措施；保护创面，避免易过敏抗生素，疗效不佳考虑耐药菌及混合感染。</li>
+<li>支持疗法：纠正低蛋白血症、水电解质紊乱，必要时输新鲜全血、血浆或蛋白，处理内脏损害。</li>
+<li>静脉注射人免疫球蛋白中和致敏抗体；血浆置换清除诱发药物及代谢产物、炎症介质；TNF-α拮抗剂可单用或联合激素用于SJS/TEN。</li>
+<li>护理及局部：糜烂面湿敷抗感染；结膜冲洗防粘连；口腔清洁防念珠菌；外阴肛周清洁干燥；防压疮。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch19">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第十九章 红斑丘疹鳞屑性皮肤病</h1>
+</div>
+<div class="chapter-body">
+<p>本组疾病病因不明，以红斑、丘疹、鳞屑为主要表现慢性炎症性皮肤病。</p>
+<h2>第一节 银屑病</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>银屑病（psoriasis）是遗传与环境共同作用诱发的免疫介导的慢性、复发性、炎症性、系统性皮肤病；表现为鳞屑性红斑、丘疹或斑块，冬重夏轻。</li>
+<li>患病率：欧美2%～4%，我国2008年六省市调查为0.47%。</li>
+</ul>
+<p><strong>病因和发病机制</strong></p>
+<ul>
+<li>遗传：约30%有家族史，一级亲属遗传度67.04%、二级亲属46.59%；父母一方患病子女约16%，双方均患达50%；易感位点PSORS1-15，易感基因80余个。</li>
+<li>免疫：T细胞异常活化、浸润及角质形成细胞过度增殖；<span class="star">★</span>Th17及IL-23/IL-17轴关键，IL-23诱导Th17分化增殖并分泌IL-17、IL-21、IL-22；泛发性脓疱型与IL-36通路相关。</li>
+<li>环境：感染、精神紧张、应激、外伤、手术、肥胖、吸烟、不良饮食、药物；<span class="star">★</span>点滴状银屑病与咽部急性链球菌感染相关性明确；皮肤屏障破坏为共性，保湿是基础治疗。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>分寻常型、关节病型、脓疱型、红皮病型，<span class="star">★</span>寻常型占90%以上；其他多由寻常型转化。</li>
+<li>寻常型（psoriasis vulgaris）：红色丘疹或斑丘疹渐扩展为边界清晰的红色斑块，形态多样（点滴状、斑块状、钱币状、地图状、蛎壳状），覆厚层银白色鳞屑。</li>
+<li><span class="star">★</span>三联征：蜡滴现象（刮除鳞屑呈层状）、薄膜现象（见淡红色半透明薄膜）、Auspitz征（点状出血，系真皮乳头顶部迂曲扩张毛细血管被刮破）。</li>
+<li>对称分布；头皮鳞屑厚、常超出发际→束状发；皱褶处鳞屑少，可糜烂、渗出、裂隙；颊黏膜灰白色环状斑，龟头暗红色斑块；甲"顶针状"凹陷；伴瘙痒。</li>
+<li>皮肤镜：亮红背景下均匀分布点状、球状、发夹状、环状血管；RCM见Munro微脓肿。</li>
+<li>分期：①进行期——皮损炎症明显，针刺、搔抓、手术可致同形反应（isomorphism）或Koebner现象；②静止期——皮损稳定、无新发、鳞屑多；③退行期——皮损缩小变平，留色素减退或沉着。</li>
+<li>急性点滴状（acute guttate psoriasis，发疹型）：青少年，常有咽部链球菌感染史；起病急，0.3～0.5cm丘疹、斑丘疹，数天泛发；数周内可消退。</li>
+<li>关节病型（psoriasis arthropathica）：关节病变与皮损同时或先后出现；任何关节均可受累（肘膝大关节、指趾小关节、脊椎、骶髂）；肿胀疼痛、活动受限，重者畸形；<span class="star">★</span>类风湿因子常阴性；X线示软骨消失、骨质疏松、关节腔狭窄，伴侵蚀和软组织肿胀。</li>
+<li>红皮病型（psoriatic erythroderma）：全身弥漫潮红、浸润肿胀，大量糠状鳞屑，可见皮岛；伴发热、表浅淋巴结肿大；病程长、易复发。</li>
+<li>脓疱型（psoriasis pustulosa）：</li>
+<li>泛发性：急性起病，针尖至粟粒淡黄或黄白色浅在无菌性小脓疱，密集、可融合成脓湖，迅速泛发；肿胀疼痛；沟状舌、甲肥厚浑浊；寒战、高热（弛张热）；脓疱1～2周干涸结痂，可周期性复发；重者可死亡。</li>
+<li>掌跖脓疱病：掌（大小鱼际）跖（中部内侧）对称；红斑基础上成批小脓疱，1～2周破裂、结痂、脱屑，鳞屑下再发新脓疱，经久不愈；甲受累。</li>
+<li>连续性肢端皮炎：局限性少见；初发指趾末端，常有外伤或感染史；粟粒大脓疱群集，干涸后覆鳞屑痂，此起彼伏，向近端扩展，通常不越腕踝；常伴甲及黏膜损害；可萎缩、屈曲挛缩；疼痛灼热，无全身症状。</li>
+<li>共病：常合并心血管、代谢、肝肾、自身免疫性疾病等，与共同遗传背景、炎症及异常免疫调节有关。</li>
+</ul>
+<p><strong>组织病理学</strong></p>
+<ul>
+<li>基底层角质形成细胞增殖加速，有丝分裂周期37.5小时，表皮更替3～4天。</li>
+<li>角化过度伴角化不全，角化不全区见<span class="star">★</span>Munro微脓肿；颗粒层减少或消失；棘层增厚；表皮突整齐向下延伸；真皮乳头上方棘层变薄；毛细血管扩张迂曲；周围淋巴细胞、中性粒细胞浸润。</li>
+<li>红皮病型：真皮浅层血管扩张充血更明显；脓疱型：<span class="star">★</span>Kogoj微脓肿。</li>
+</ul>
+<p><strong>诊断和鉴别诊断</strong></p>
+<ul>
+<li>依据典型临床表现诊断分型；组织病理有诊断价值，皮肤影像学有辅助价值。头皮损害与脂溢性皮炎、头癣鉴别；躯干四肢皮损与二期梅毒疹、扁平苔藓、慢性湿疹鉴别。</li>
+</ul>
+<p><strong>预防和治疗</strong></p>
+<ul>
+<li>目标：控制稳定病情、减少复发、控制并发症及共病、提高生活质量，力求皮损完全或几乎完全清除。</li>
+<li>局部：保湿剂为基础；外用糖皮质激素有效，注意不良反应，<span class="star">★</span>避免突然停药以免诱发脓疱型或红皮病型；可外用维A酸类、维生素D3衍生物、钙调磷酸酶抑制剂、芳香烃受体调节剂、角质促成剂；PUVA、UVB（尤其NB-UVB）、308nm准分子光、浴疗。</li>
+<li>系统：抗生素、维A酸类、免疫抑制剂（适用于中重度斑块型及特殊类型）。</li>
+<li>生物制剂：TNF-α抑制剂（依那西普、英夫利西单抗、阿达木单抗）、IL-12/IL-23抑制剂（乌司奴单抗）、IL-23（p19）抑制剂（古塞奇尤单抗）、IL-17A抑制剂（司库奇尤单抗、依奇珠单抗）。</li>
+<li>小分子：PDE-4抑制剂（阿普米司特）、JAKs抑制剂、TYK2抑制剂（氘可来昔替尼）；<span class="star">★</span>泛发性脓疱型可用IL-36受体抑制剂（佩索利单抗）；中药也有效。</li>
+</ul>
+<h2>第二节 玫瑰糠疹</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>玫瑰糠疹（pityriasis rosea）以瘙痒性丘疹鳞屑性红斑为典型皮损的炎症性、自限性皮肤病。</li>
+</ul>
+<p><strong>病因和发病机制</strong></p>
+<ul>
+<li>病因不明，可能与人类疱疹病毒HHV-7、HHV-6感染有关，细胞免疫参与。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>中青年，春秋季多见；<span class="star">★</span>母斑（前驱斑）：初起单个玫瑰色淡红斑，椭圆或环状，边缘略隆起、中央色浅，直径迅速扩大至2～3cm，边界清，覆细小鳞屑，好发于躯干及四肢近端。</li>
+<li>1～2周内皮损增多扩大，0.2～1cm椭圆形，边缘覆圈状游离缘向内的细薄鳞屑，<span class="star">★</span>长轴与皮纹平行；瘙痒；自限性，病程2～12周，愈后多不复发。</li>
+</ul>
+<p><strong>诊断和鉴别诊断</strong></p>
+<ul>
+<li>典型临床表现诊断；与银屑病、二期梅毒疹、脂溢性皮炎、花斑糠疹、药疹鉴别。</li>
+</ul>
+<p><strong>预防和治疗</strong></p>
+<ul>
+<li>自限性，目的为控制症状；局部外用糖皮质激素；瘙痒明显口服抗组胺药；重或病程长者短期小剂量激素；UVB可促皮损消退。</li>
+</ul>
+<h2>第三节 多形红斑</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>多形红斑（erythema multiforme，EM）以靶形或虹膜状红斑为典型皮损，为急性炎症性皮肤病，常伴黏膜损害，有自限性、易复发。</li>
+</ul>
+<p><strong>病因和发病机制</strong></p>
+<ul>
+<li>感染、药物、食物及物理因素（外伤、寒冷、日光等）；<span class="star">★</span>单纯疱疹病毒（HSV）最常见，约50%病前有感染史；药物引起者称多形红斑型药疹。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>儿童及青年女性，春秋季；起病较急，可有畏寒、发热、头痛、关节肌肉酸痛；皮损多形（红斑、丘疹、水疱、大疱等），分3型：</li>
+<li>红斑-丘疹型：最常见，多为HSV感染诱发；病情轻；好发于面颈及四肢远端伸侧，黏膜少受累；初为0.5～1.0cm圆形/椭圆形水肿性红斑，鲜红、边界清；典型为暗红色斑，中央青紫或紫癜，重者水疱，呈<span class="star">★</span>同心圆状靶形（target lesion）或虹膜样皮损（iris lesion），可融合成回状、地图状；瘙痒、轻痛或灼热；2～4周消退，留暂时性色素沉着。</li>
+<li>水疱-大疱型：由前型发展，伴全身症状；向心扩散，口、鼻、眼及外生殖器黏膜糜烂；渗出重，浆液性水疱、大疱或血疱，周围暗红晕。</li>
+<li>重症型：即Stevens-Johnson综合征。</li>
+</ul>
+<p><strong>组织病理学</strong></p>
+<ul>
+<li>角质形成细胞坏死，基底细胞液化变性，表皮下水疱，真皮上部水肿、血管扩张、红细胞外渗，血管周围淋巴细胞及少数嗜酸性粒细胞浸润。</li>
+</ul>
+<p><strong>诊断和鉴别诊断</strong></p>
+<ul>
+<li>依据好发年龄及典型表现诊断分型；与冻疮、红斑狼疮、大疱性类天疱疮、固定型药疹、二期梅毒鉴别。</li>
+</ul>
+<p><strong>预防和治疗</strong></p>
+<ul>
+<li>寻找病因，停用可疑药物；轻症多自愈，重症需积极治疗。</li>
+<li>局部：消炎、收敛、止痒、预防感染；无糜烂外用炉甘石洗剂或糖皮质激素；渗出糜烂用3%硼酸溶液或生理盐水湿敷；破溃外用0.5%新霉素霜或莫匹罗星；加强口腔、眼部护理，防眼睑粘连和失明。</li>
+<li>系统：轻症口服抗组胺药；<span class="star">★</span>重症尽早足量糖皮质激素，控制后渐减量，同时支持疗法、维持水电解质平衡及营养；合并HSV感染及时抗病毒。</li>
+</ul>
+<h2>第四节 扁平苔藓</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>扁平苔藓（lichen planus，LP）是一种特发性炎症性皮肤病，典型皮损为多角形紫红色扁平丘疹，好发四肢屈侧，黏膜常受累，病程慢性。</li>
+</ul>
+<p><strong>病因和发病机制</strong></p>
+<ul>
+<li>尚无定论；免疫（主要为细胞免疫）、遗传、丙型肝炎病毒感染、神经精神因素、药物等可能有关；部分合并自身免疫病（白癜风、桥本甲状腺炎、结缔组织病等）。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>好发四肢屈侧；典型皮损为高起的紫红色扁平丘疹，粟粒至绿豆大，多角形或圆形，边界清，表面有蜡样薄膜，可见白色光泽小点或白色网状条纹（<span class="star">★</span>Wickham纹，特征性）；可密集成片或融合成斑块，急性期同形反应；常伴瘙痒。</li>
+<li>可累及口腔颊黏膜和龟头，呈白色网状条纹，可融合、增大、糜烂；头皮损害可致永久性脱发；甲板增厚或变薄、纵嵴、纵沟或甲翼状胬肉，可因萎缩脱甲；病程慢性，数周至数月。</li>
+<li>亚型：急性泛发性、慢性局限性、色素型、萎缩型、肥厚型及大疱型等。</li>
+</ul>
+<p><strong>组织病理学</strong></p>
+<ul>
+<li>表皮角化过度，颗粒层楔形增厚，棘层不规则增厚，表皮突呈锯齿状，基底细胞液化变性，真皮上部淋巴细胞呈带状浸润，真皮乳头层见胶样小体及噬黑素细胞。</li>
+</ul>
+<p><strong>诊断和鉴别诊断</strong></p>
+<ul>
+<li>典型皮损结合病理诊断；与银屑病、盘状红斑狼疮、慢性湿疹鉴别；口腔和外阴皮损与黏膜白斑、念珠菌病、天疱疮鉴别。</li>
+</ul>
+<p><strong>预防和治疗</strong></p>
+<ul>
+<li>无特效治疗，综合治疗。</li>
+<li>局部：维A酸类、钙调磷酸酶抑制剂、糖皮质激素或局部封闭；口腔糜烂用利多卡因漱口；PUVA或NB-UVB；溃疡性、持续糜烂或癌变者可手术切除。</li>
+<li>系统：抗组胺药用于严重瘙痒；肥厚型或泛发者口服糖皮质激素或维A酸类；困难者可用羟氯喹、氨苯砜、免疫抑制剂或免疫调节剂，注意监测不良反应。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch21">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第二十一章 大疱性皮肤病</h1>
+</div>
+<div class="chapter-body">
+<p><strong>概述</strong></p>
+<ul>
+<li>大疱性皮肤病（bullous dermatosis）指发生于皮肤黏膜、以水疱大疱为基本损害的皮肤病。按机制分自身免疫性（可检出抗体）与非自身免疫性（多遗传）；按水疱部位分表皮内与表皮下水疱病。表皮内自身免疫性主要为天疱疮，表皮下自身免疫性如大疱性类天疱疮、瘢痕性类天疱疮、线状IgA大疱性皮病等。本章介绍天疱疮与大疱性类天疱疮。</li>
+</ul>
+<h2>第一节 天疱疮</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>天疱疮（pemphigus）是一组由角质形成细胞松解引起的自身免疫性慢性大疱性皮肤病；特点为皮肤黏膜松弛性水疱或大疱、易破呈糜烂面，<span class="star">★</span>棘细胞松解征（Nikolsky sign，尼氏征）阳性；病理为表皮内水疱；血清及角质形成细胞间存在IgG型抗桥粒黏蛋白抗体（天疱疮抗体）。</li>
+</ul>
+<p><strong>病因和发病机制</strong></p>
+<ul>
+<li>病因未明；HLA-DRB1<em>04:02、HLA-DQB1</em>05:03与遗传易感有关；为抗体介导的器官特异性自身免疫病。</li>
+<li>抗原即桥粒黏蛋白（Dsg）：<span class="star">★</span>寻常型抗原（PVA）为Dsg3，落叶型抗原（PFA）为Dsg1。抗体致细胞间黏附丧失、棘层松解（干扰连接、激活蛋白酶水解连接、诱导凋亡）。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>中老年好发，儿童罕见，男多于女；多数为寻常型，另有增殖型、落叶型、红斑型及特殊类型。</li>
+<li><span class="star">★</span>寻常型（pemphigus vulgaris）：最常见、最严重；好发口腔、头皮和胸背部；几乎所有患者有口腔黏膜受累，多为首发。正常皮肤或红斑上水疱大疱，疱壁薄、尼氏征阳性、易破成痛性糜烂面，渗液多、结痂，继发感染有臭味；预后较差，死因多为长期大量激素所致感染、多器官衰竭或恶病质。</li>
+<li>增殖型（pemphigus vegetans）：少见，寻常型亚型，抗原一致；好发皱褶（腋窝、腹股沟）、腔口（外阴、肛周）及四肢，口腔损害较迟且轻；薄壁水疱，尼氏征阳性，糜烂面乳头状肉芽增殖；有臭味；慢性，预后较好。</li>
+<li>落叶型（pemphigus foliaceus）：好发头面及胸背上部；黏膜受累少且轻；红斑基础上水疱，尼氏征阳性，<span class="star">★</span>疱壁更薄、易破，糜烂不显著，覆黄褐色油腻性痂和鳞屑如落叶状；病情较轻，预后较好。</li>
+<li>红斑型（pemphigus erythematosus）：落叶型亚型，抗原一致；好发头面、躯干上部及上肢等暴露或皮脂腺丰富处，不累及下肢与黏膜；红斑鳞屑、角化过度，面部蝶形；可有ANA、RF及基底膜Ig沉积，需与红斑狼疮鉴别；预后大多良好。</li>
+<li>特殊类型：</li>
+<li>副肿瘤性：合并淋巴系统肿瘤，任何年龄；病情重、黏膜损害突出；皮损多形，见多形红斑及扁平苔藓样损害；治疗抵抗，预后差。</li>
+<li>药物性：用药数月甚至一年后发生，多由含巯基药（D-青霉胺、卡托普利、吡罗昔康、利福平）诱发；黏膜受累少而轻，多呈红斑型，停药可自愈。</li>
+<li>IgA天疱疮：中老年女性，皱褶部位；红斑基础无菌性脓疱、水疱，瘙痒，尼氏征阴性；棘细胞间及血清抗体均IgA型。</li>
+<li>疱疹样天疱疮：中老年，躯干四肢近端对称；多形性，以0.5cm小水疱为主，尼氏征阴性，黏膜罕见，瘙痒明显。</li>
+</ul>
+<p><strong>组织病理学</strong></p>
+<ul>
+<li>取水疱边缘；棘层松解、表皮内裂隙或水疱，疱腔内棘层松解细胞（较棘细胞大、圆形、胞质嗜酸性、核大深染、核周浅蓝晕）。</li>
+<li>部位：<span class="star">★</span>寻常型、增殖型位于基底层上方，呈"墓碑状"；落叶型、红斑型位于棘层上部或颗粒层；疱疹样位于棘层中部，疱内嗜酸或中性粒细胞。</li>
+<li>DIF：<span class="star">★</span>棘细胞间IgG及C3呈网格状沉积，少数IgM/IgA；寻常型、增殖型在棘层下方，落叶型、红斑型在棘层上方甚至颗粒层。IIF：血清IgG棘细胞间网格状。</li>
+<li>ELISA：抗Dsg3和/或Dsg1抗体，水平与症状相关。</li>
+</ul>
+<p><strong>诊断和鉴别诊断</strong></p>
+<ul>
+<li>依据临床、病理及免疫病理诊断；与BP、重症多形红斑、大疱性表皮松解型药疹、脂溢性皮炎、红斑狼疮鉴别。</li>
+</ul>
+<p><strong>预防和治疗</strong></p>
+<ul>
+<li>目的：控制新发、防复发；关键为糖皮质激素等免疫抑制剂的合理应用及防并发症。</li>
+<li>一般：支持疗法、营养易消化饮食，纠正低蛋白血症及水电解质酸碱平衡。</li>
+<li>局部：糜烂面护理及防继发感染是降死亡率的关键；广泛者暴露疗法，注意室温、清洁、通风干燥；条件差用油纱布遮盖。</li>
+<li>系统：<span class="star">★</span>糖皮质激素为一线，尽早、足量、规范，初始多为大剂量，黏膜重、范围广者静脉给药；<span class="star">★</span>1周内无新水疱示剂量足够，否则加量或加免疫抑制剂；无新水疱2周后可逐渐减量（缓慢防复发）；皮损消退后小剂量泼尼松长期维持，多数需3年或更长。</li>
+<li>顽固局限（头皮、口腔或增殖性）可皮损内注射；中重度初始或单用激素不佳者联合免疫抑制剂；IVIG用于常规无效或有禁忌者；生物制剂（CD20抑制剂）可用。</li>
+<li>最主要死因为继发感染，避免不必要超量免疫抑制是预防关键。</li>
+</ul>
+<h2>第二节 大疱性类天疱疮</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>大疱性类天疱疮（bullous pemphigoid，BP）是好发于老年人的自身免疫性表皮下大疱性皮肤病。</li>
+</ul>
+<p><strong>病因和发病机制</strong></p>
+<ul>
+<li>病因未明；痴呆、帕金森病、脑血管障碍、癫痫老年患者好发，多发性硬化风险最高；血清抗基底膜带自身抗体结合于透明层，属器官特异性自身免疫病。</li>
+<li>靶抗原为半桥粒BPAG1（BP230）、BPAG2（BP180）；BP180跨膜，氨基端位于半桥粒斑块内、羧基端位于基底膜带；抗BP180氨基端抗体转移至鼠可复制BP模型。</li>
+<li>抗原-抗体反应在补体参与下趋化中性粒细胞、嗜酸性粒细胞、肥大细胞，释放酶及炎症因子损伤连接结构。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>60岁以上；好发胸腹部、四肢及手足；典型为正常皮肤或红斑上紧张性水疱大疱，<span class="star">★</span>疱壁厚、半球状，直径＜1cm至数厘米，疱液清亮（少数血性），不易破，尼氏征阴性；糜烂面覆痂或血痂，可自愈。</li>
+<li>口腔黏膜损害少而轻；瘙痒；进展缓慢，愈后色素沉着数周至数月，很少瘢痕，预后好于天疱疮；死因为消耗性衰竭、激素并发症、多器官衰竭。</li>
+</ul>
+<p><strong>组织病理学</strong></p>
+<ul>
+<li>取水疱边缘；<span class="star">★</span>表皮下水疱，单房性，疱顶多为正常皮肤，疱腔内嗜酸性粒细胞；真皮乳头血管周围嗜酸、淋巴、中性粒细胞浸润。</li>
+<li>DIF：90%以上IgG和C3沿基底膜带<span class="star">★</span>线状沉积，少IgM/IgA；盐裂皮肤DIF示IgG、C3沉积于表皮侧；免疫电镜示半桥粒、透明板上部；IIF：血清IgG基底膜带线状。</li>
+<li>ELISA：抗BP180、BP230抗体（IgG或IgE型，IgE型与瘙痒、高嗜酸、高IgE相关）。</li>
+</ul>
+<p><strong>诊断和鉴别诊断</strong></p>
+<ul>
+<li>依据临床、病理及免疫病理诊断；与天疱疮、湿疹、痒疹、糖尿病性大疱、营养不良性大疱鉴别。</li>
+</ul>
+<p><strong>预防和治疗</strong></p>
+<ul>
+<li>目的：控制新发及瘙痒，防紧张性大疱和糜烂继发；加强支持、维持水电解质平衡、预防感染。</li>
+<li>局部：大疱划破或抽液，保留疱壁；糜烂处理同天疱疮；局限或轻度<span class="star">★</span>首选外用超强效或强效糖皮质激素软膏，按病情定剂量次数，全身涂抹（头面除外）；注意皮肤变薄、毛细血管扩张、局部感染。</li>
+<li>系统：<span class="star">★</span>糖皮质激素首选，用于中重度或外用无效；中小剂量开始，稳定2周后缓慢减量；不佳或禁忌联合免疫抑制剂；顽固者用生物制剂（CD20抑制剂、IgE抑制剂、IL-4/IL-13抑制剂）；轻症用米诺环素或红霉素+大剂量烟酰胺，多西环素、氨苯砜可能有效；抵抗者用IVIG、血浆置换或过滤。</li>
+</ul>
+<p><strong>天疱疮与大疱性类天疱疮鉴别</strong></p>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>天疱疮</th>
+<th>大疱性类天疱疮</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年龄</td>
+<td>中老年</td>
+<td>60岁以上</td>
+</tr>
+<tr>
+<td>水疱</td>
+<td>松弛性，疱壁薄，易破</td>
+<td>紧张性，疱壁厚，不易破</td>
+</tr>
+<tr>
+<td>尼氏征</td>
+<td>阳性</td>
+<td>阴性</td>
+</tr>
+<tr>
+<td>黏膜</td>
+<td>常见，寻常型几乎均有</td>
+<td>少而轻</td>
+</tr>
+<tr>
+<td>水疱位置</td>
+<td>表皮内</td>
+<td>表皮下</td>
+</tr>
+<tr>
+<td>病理</td>
+<td>棘层松解，见松解细胞</td>
+<td>表皮下水疱，疱内嗜酸粒细胞</td>
+</tr>
+<tr>
+<td>DIF</td>
+<td>棘细胞间IgG、C3网格状</td>
+<td>基底膜带IgG、C3线状</td>
+</tr>
+<tr>
+<td>靶抗原</td>
+<td>Dsg3/Dsg1</td>
+<td>BP180/BP230</td>
+</tr>
+<tr>
+<td>预后</td>
+<td>较差</td>
+<td>较好</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section><section class="chapter" id="ch24">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第二十四章 皮肤附属器疾病</h1>
+</div>
+<div class="chapter-body">
+<h2>第一节 痤疮</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>痤疮（acne）：好发于青春期、主要累及<strong>面部毛囊皮脂腺单位</strong>的慢性炎症性皮肤病，表现为<strong>粉刺、丘疹、脓疱、囊肿或结节</strong>。</li>
+</ul>
+<p><strong>病因与发病机制</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>遗传</strong>：在重度痤疮中作用重要。</li>
+<li><strong>雄激素与皮脂</strong>：雄激素增高或性激素失衡→皮脂腺增大、皮脂分泌增加，为发病<strong>前提条件</strong>；脂质成分改变（过氧化鲨烯、游离脂肪酸、不饱和脂肪酸增加，亚油酸降低）亦重要。</li>
+<li><strong>毛囊皮脂腺导管角化异常</strong>：与炎症同为<strong>主要病理特征</strong>。</li>
+<li><strong>微生物与免疫</strong>：痤疮丙酸杆菌等增殖（皮脂提供油脂及厌氧环境），经固有免疫与获得性免疫参与；炎症使毛囊壁破裂、内容物溢入真皮→毛囊周围炎症→炎性丘疹至囊肿。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li><strong>15～30 岁</strong>；好发<strong>面颊、额部、下颏</strong>，次为胸、背、肩，多对称，常伴毛孔粗大、皮脂溢出。</li>
+<li><strong>白头粉刺</strong>（闭合性，黄色皮脂角质栓）、<strong>黑头粉刺</strong>（开放性，脂栓被氧化）；加重见炎性丘疹（顶端小脓疱）、结节、囊肿（可成脓肿、窦道、瘢痕）。症状轻，炎症明显时痛；慢性、易复发；遗留红斑、色素沉着及肥厚性或萎缩性瘢痕。</li>
+<li><strong>分级（3 度 4 级）</strong> <span class="star">★</span>：Ⅰ级仅粉刺；Ⅱ级加炎性丘疹；Ⅲ级加脓疱；Ⅳ级加结节、囊肿或瘢痕。</li>
+<li>特殊类型：<strong>聚合性痤疮</strong>（青年男性，结节、囊肿、窦道、瘢痕）、<strong>暴发性痤疮</strong>（＋发热、关节痛、贫血）、药物性（激素等，炎性皮损为主）、非药物性（矿物油等，粉刺为主）。</li>
+</ul>
+<p><strong>诊断与鉴别诊断</strong></p>
+<ul>
+<li>青年、颜面胸背对称粉刺至囊肿性皮损。鉴别<strong>玫瑰痤疮</strong>、颜面播散性粟粒性狼疮。</li>
+</ul>
+<p><strong>治疗</strong> <span class="star">★</span></p>
+<ul>
+<li>原则：<strong>去脂、溶解角质、杀菌、抗炎、调节激素水平</strong>；辅以控油保湿、忌挤压、限制高血糖负荷饮食及奶制品。</li>
+<li>局部：<strong>维 A 酸类</strong>（改善角化、溶解粉刺、抗炎）；<strong>过氧化苯甲酰</strong>为<strong>炎性痤疮首选外用抗菌药</strong>；外用抗生素易耐药，不推荐单独或长期用；<strong>壬二酸</strong>对炎症及粉刺均有效。</li>
+<li>系统：抗生素<strong>首选四环素类</strong>，不耐受或禁忌选<strong>大环内酯类</strong>；<strong>异维 A 酸</strong>用于结节囊肿型、伴严重皮脂溢出、其他疗法无效的中重度、有瘢痕倾向、暴发性及聚合性痤疮；抗雄激素用于伴高雄激素表现的女性；聚合性/暴发性短期中小剂量<strong>泼尼松</strong>；严重结节囊肿可皮损内注射糖皮质激素。</li>
+<li>物理与化学：光动力疗法（中重度替代）；蓝光、红光；强脉冲光/脉冲染料激光治炎症后红斑，点阵激光治瘢痕；化学剥脱。</li>
+</ul>
+<h2>第二节 脂溢性皮炎</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>脂溢性皮炎（seborrheic dermatitis）：好发于<strong>头面、胸背等皮脂溢出部位</strong>的慢性、复发性、炎症性皮肤病。</li>
+<li>与<strong>马拉色菌定植</strong>、脂质增加、屏障受损、免疫反应及个体易感性相关；马拉色菌水解皮脂中甘油三酯产生<strong>游离脂肪酸</strong>刺激炎症；精神因素、维生素 B 族缺乏、嗜酒等可影响病情。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>面部好发<strong>眉弓、鼻唇沟、胡须区</strong>，常延及<strong>发际边及耳后</strong>，以<strong>红斑及油腻性脱屑</strong>为特点。</li>
+<li>头皮两型：<strong>鳞屑型</strong>（红斑＋小片糠秕状脱屑，头发稀疏或脱落）；<strong>结痂型</strong>（多见肥胖者，厚积黏着油腻性痂，痂下炎症明显，间有糜烂渗出）。</li>
+<li>躯干散发，可融合成多环形或地图状；搔抓可继发感染甚至红皮病；伴瘙痒。<strong>泛发严重者需排查 HIV 感染</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别诊断</strong></p>
+<ul>
+<li>据典型表现诊断；鉴别<strong>银屑病、玫瑰痤疮、体癣、玫瑰糠疹、系统性红斑狼疮、落叶型天疱疮</strong>。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>局部（去脂、消炎、杀菌、止痒；辅以生活规律、限制多脂多糖饮食、忌酒及辛辣）：<strong>外用抗真菌剂</strong>；<strong>钙调磷酸酶抑制剂</strong>用于中重度；<strong>中效糖皮质激素</strong>短期用于炎症较重皮损；头部用含<strong>酮康唑、二硫化硒或水杨酸</strong>的洗发水。</li>
+<li>系统：瘙痒剧用止痒镇静剂，补充维生素 B 族或锌；泛发或真菌感染用<strong>伊曲康唑</strong>；继发细菌感染用四环素类或大环内酯类；有红皮病倾向且无禁忌者短期中小剂量激素。</li>
+</ul>
+<h2>第三节 玫瑰痤疮</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>玫瑰痤疮（rosacea），旧称<strong>酒渣鼻</strong>：好发于<strong>面中部</strong>、累及面部<strong>血管、神经及毛囊皮脂腺单位</strong>的慢性复发性炎症性疾病，好发 <strong>20～50 岁女性</strong>。</li>
+</ul>
+<p><strong>病因与发病机制</strong></p>
+<ul>
+<li>遗传易感（<strong>HLA-DRA、BTNL2</strong>）基础上，以<strong>固有免疫和神经血管舒缩功能异常</strong>为主。</li>
+<li>外界刺激激活 <strong>TRPV/TRPA1</strong>→神经肽释放→<strong>神经源性炎症</strong>、脉管舒缩紊乱；<strong>TLR-2</strong>、<strong>LL-37</strong> 活化；皮肤屏障功能障碍；毛囊蠕形螨等微生态紊乱可能参与。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>主要表现：<strong>阵发性潮红、持续性红斑、丘疹、脓疱、毛细血管扩张、增生肥大</strong>；次要：皮肤敏感、水肿、干燥、眼部表现。</li>
+<li>既往分 4 型：<strong>红斑毛细血管扩张型、丘疹脓疱型、增生肥大型、眼型</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别诊断</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>2017 年 NRSEC 标准</strong>：面中部可能周期性加重的<strong>持续性红斑</strong>及<strong>增生肥大</strong>为 2 个诊断性特征，符合 1 条即可诊断；<strong>阵发性潮红、丘疹和/或脓疱、毛细血管扩张、部分眼部表现</strong>为主要特征，符合 ≥2 条提示本病。</li>
+<li>鉴别：<strong>寻常痤疮</strong>、脂溢性皮炎、接触性皮炎、系统性红斑狼疮、红斑型天疱疮等。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>局部：<strong>外用抗生素</strong>（甲硝唑、克林霉素等）对<strong>丘疹脓疱</strong>较好，对红斑及毛细血管扩张欠佳；过氧化苯甲酰、壬二酸；<strong>α 肾上腺素受体激动剂</strong>（溴莫尼定、羟甲唑啉）收缩血管改善红斑；单纯增生肥大者可手术。</li>
+<li>系统：<strong>丘疹脓疱型一线为抗生素</strong>（<strong>多西环素或米诺环素</strong>，不耐受选大环内酯类）；<strong>增生肥大型首选异维 A 酸</strong>；甲硝唑为二线；可选用羟氯喹、β 受体拮抗剂等。</li>
+<li>物理与化学：红光、黄光、强脉冲光、染料激光治红斑及毛细血管扩张；CO₂/Er 激光用于早中期增生型；屏障受损、潮红明显者慎用光电。</li>
+</ul>
+<h2>第四节 斑秃</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>斑秃（alopecia areata，AA）：常见的<strong>炎症性非瘢痕性脱发</strong>；遗传与环境共同作用的<strong>毛囊特异性自身免疫病</strong>；约 <strong>1/3</strong> 有阳性家族史，同卵双生子共同患病率约 <strong>55%</strong>。</li>
+<li>生长期毛囊周围以 <strong>Th1</strong> 为主浸润；活化 <strong>CD8⁺T 细胞</strong>释放 <strong>IFN-γ</strong>，经 <strong>JAK 信号通路</strong>干扰毛囊周期；可并发自身免疫性甲状腺疾病。</li>
+</ul>
+<p><strong>临床表现</strong> <span class="star">★</span></p>
+<ul>
+<li>任何年龄、青壮年多见；<strong>突然出现</strong>圆形或椭圆形、直径 <strong>1～10cm</strong>、边界清晰的脱发区，<strong>皮肤光滑，无炎症、鳞屑和瘢痕</strong>。</li>
+<li>分<strong>进展期、稳定期、恢复期</strong>：进展期边缘头发松动易拔出，<strong>拉发试验阳性</strong>（5 天不洗发，拉起约五六十根向发梢滑动，<strong>拉下＞6 根</strong>），皮肤镜见毛干近端萎缩的<strong>"惊叹号样"</strong>发；稳定期边缘不松动；<strong>3～4 个月</strong>后进恢复期，先长细软色浅绒毛。</li>
+<li>可自行缓解亦可复发；脱发愈广、病程愈长再生愈少，<strong>枕部等头皮边缘较难再生</strong>。</li>
+<li><strong>全秃</strong>（头发全脱）；<strong>普秃</strong>（alopecia universalis，眉毛、睫毛、腋毛、阴毛及全身毳毛全脱）；甲受累 <strong>2%～44%</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别诊断</strong></p>
+<ul>
+<li><strong>斑状脱发、头皮正常、无自觉症状</strong>；鉴别假性斑秃、拔毛癖、头癣、系统性红斑狼疮、梅毒性秃发。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>局部：<strong>外用强效/超强效糖皮质激素</strong>为轻中度主要方法；小面积稳定期可<strong>皮损内注射糖皮质激素</strong>；重度（<strong>≥50%</strong>）外用接触致敏剂<strong>二苯环丙烯酮</strong>；<strong>米诺地尔</strong>用于稳定期及小面积；NB-UVB、308nm 准分子光等光疗有效。</li>
+<li>系统：急性进展期、大面积中重度成人可酌情系统用糖皮质激素；常规无效可用 <strong>JAKs 抑制剂</strong>（如<strong>巴瑞替尼</strong>）。</li>
+</ul>
+<h2>第五节 雄激素性秃发</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>雄激素性秃发（androgenetic alopecia，AGA）：常见<strong>非瘢痕性脱发</strong>，分男性型与女性型；有遗传易感性，<strong>雄激素信号通路</strong>关键。</li>
+<li>脱发区毛囊 <strong>Ⅱ型 5α-还原酶</strong>活性明显高于非脱发区，使睾酮转化为 <strong>5α-二氢睾酮（DHT）</strong>，与毛囊雄激素受体结合→<strong>毛囊周期缩短、毛囊微小化</strong>，粗黑毛发变浅色毳毛→毛囊萎缩消失。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>常青春期发病，进行性头发直径减小、密度降低，<strong>常伴头皮油脂分泌增多</strong>，无自觉症状。</li>
+<li><strong>男性型</strong>：前额及双鬓角发际线后移，前额变高呈 <strong>V 字形</strong>秃发，与顶部融合，仅枕及两颞保留，呈<strong>"马蹄形"</strong>；脱发区光滑，可见纤细毳毛。</li>
+<li><strong>女性型</strong>：多为<strong>头顶部毛发稀疏，前额发际线不后移</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别诊断</strong></p>
+<ul>
+<li>据家族史及典型表现诊断。鉴别弥漫性斑秃、前额纤维化秃发、营养不良、化疗、内分泌疾病、缺铁性贫血；与<strong>休止期秃发</strong>鉴别（脱发＞<strong>25%</strong> 才被重视）。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li><strong>早发现、早诊断、早治疗</strong>。</li>
+<li>局部：<strong>米诺地尔</strong>扩张头皮血管、促毛囊生长，<strong>男性 5%、女性 2% 浓度</strong>，常见不良反应为接触性皮炎、多毛；<strong>毛发移植</strong>（<strong>FUT</strong> 毛囊单位移植术、<strong>FUE</strong> 毛囊单位钻取术）取后枕部对雄激素不敏感毛囊。</li>
+<li>系统：<strong>非那雄胺</strong>抑制Ⅱ型 5α-还原酶，为<strong>男性型 AGA 一线治疗</strong>，疗程 <strong>6～12 个月或以上</strong>；<strong>环丙孕酮、螺内酯</strong>用于女性（尤并发痤疮、多毛者），长期使用警惕血栓、乳腺癌。</li>
+<li>物理与化学：低能量激光、富血小板血浆等辅助；重症可用发片、假发遮盖。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch28">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第二十八章 皮肤肿瘤</h1>
+</div>
+<div class="chapter-body">
+<p><strong>概述</strong></p>
+<ul>
+<li>皮肤肿瘤分<strong>良性</strong>与<strong>恶性</strong>；另有可演变为恶性的<strong>癌前期皮肤病变</strong>（如光线性角化病）。</li>
+</ul>
+<h2>第一节 痣细胞痣</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>痣细胞痣（nevocytic nevus）又称色素痣、黑素细胞痣，黑素细胞起源的<strong>良性</strong>肿瘤；痣细胞随年龄由表皮移入真皮，分<strong>交界痣、复合痣、皮内痣</strong>。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>先天或后天性，任何部位；斑疹或斑丘疹，也可乳头瘤状或结节，表面光滑，可有或无毛发；棕、褐、蓝黑或黑色。皮肤镜：交界痣<strong>网格状色素</strong>、皮内痣<strong>鹅卵石样结构</strong>。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li>交界痣痣细胞位于表皮-真皮交界处，皮内痣位于真皮，复合痣两者均有。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>一般不需；<strong>掌跖、腰围、腋窝、腹股沟、肩部</strong>等易摩擦部位可切除；有恶变倾向者及早切除＋病理。</li>
+</ul>
+<h2>第二节 皮脂腺痣</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>皮脂腺痣（sebaceous nevus）又称先天性皮脂腺增生，以不成熟毛囊及皮脂腺、顶泌汗腺增生为特征，见于约 <strong>0.3%</strong> 新生儿。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>出生即有、伴终身；好发<strong>头面部</strong>，圆形、卵圆形或带状斑块，头皮无毛发；儿童期黄色褐色蜡样斑块，青春期疣状或分瓣状，老年期疣状、棕褐色。</li>
+<li><strong>10%～40%</strong> 并发其他皮肤肿瘤：良性以<strong>毛母细胞瘤、乳头状汗管囊腺瘤</strong>常见，恶性以<strong>基底细胞癌</strong>最常见。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>激光、电灼或手术切除（大者扩张术后切除）；<strong>青春期前</strong>治疗，需彻底否则复发。</li>
+</ul>
+<h2>第三节 血管瘤与脉管畸形</h2>
+<p><strong>概念</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>血管瘤</strong>为血管内皮细胞异常增殖；<strong>脉管畸形</strong>为血管或淋巴管管腔扩张。</li>
+</ul>
+<p><strong>一、血管瘤（婴儿血管瘤，IH）</strong></p>
+<ul>
+<li>临表：初为充血性、擦伤样或毛细血管扩张性斑片；生后 <strong>3 个月</strong>早期增殖期→草莓样斑块或肿瘤；<strong>6～9 个月</strong>晚期增殖期；<strong>90%</strong> 患儿 <strong>4 岁前</strong>消退。</li>
+<li>鉴别毛细血管静脉畸形、静脉畸形、淋巴管畸形（据病史、临床及影像诊断）。</li>
+<li>治疗：浅表者用<strong>β 受体拮抗剂</strong>、脉冲染料激光，无效者局部注射、栓塞、手术；<strong>高风险</strong>（快速增殖或影响重要器官功能）一线<strong>口服普萘洛尔</strong>，禁忌用糖皮质激素。</li>
+</ul>
+<p><strong>二、脉管畸形</strong></p>
+<ul>
+<li><strong>毛细血管畸形</strong>（鲜红斑痣）：最常见先天性毛细血管畸形，出生即有，好发颜面颈；<strong>压之部分或完全褪色</strong>；可伴 <strong>Sturge-Weber 综合征</strong>（癫痫、对侧脑瘫、青光眼）、<strong>Klippel-Trenaunay 综合征</strong>（骨肥大静脉曲张）。</li>
+<li><strong>静脉畸形</strong>：柔软可压缩的蓝紫色皮下肿块，随年龄增大、疼痛；可伴 <strong>Maffucci 综合征</strong>（软骨发育不良、骨软骨瘤）、<strong>蓝色橡皮疱样痣综合征</strong>（肠道受累→出血贫血）。</li>
+<li><strong>淋巴管畸形</strong>：分<strong>巨囊型（≥2cm³）、微囊型（＜2cm³）、混合型</strong>；好发颈、腋下、外阴、腹膜后；微囊型呈<strong>蛙卵样</strong>；不自行消退，外伤、感染、出血后可突增。</li>
+<li>毛细血管畸形<strong>内皮细胞不增生</strong>，用脉冲染料激光或光动力；静脉畸形以局部束缚为基础，可用西罗莫司、注射、栓塞、手术；淋巴管畸形用西罗莫司、激光、硬化剂、手术。</li>
+</ul>
+<h2>第四节 瘢痕疙瘩</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>瘢痕疙瘩（keloid）为真皮结缔组织过度增生的良性肿瘤；多有<strong>瘢痕体质</strong>，继发于外伤或自发。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>好发<strong>前胸、上背、颈、肩、耳、下腹、下肢</strong>；红色丘疹→<strong>超出原损伤部位</strong>、表面光滑发亮，呈<strong>蟹足样</strong>；早期潮红触痛、橡皮样硬，后期色淡质硬。</li>
+</ul>
+<p><strong>组织病理与鉴别</strong></p>
+<ul>
+<li>真皮粗大胶原纤维交织、边界不清，后期玻璃样变，附属器萎缩。</li>
+<li>与<strong>肥厚性/增生性瘢痕</strong>鉴别：后者不超出原皮损范围、数月后停止发展、无蟹足、少玻璃样变胶原。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>皮损内注射（<strong>糖皮质激素＋氟尿嘧啶/博来霉素</strong>、肉毒毒素）或联合光电；<strong>单纯手术切除复发率高</strong>，术后联合浅层 X 线放疗、局部注射、同位素敷贴。</li>
+</ul>
+<h2>第五节 脂溢性角化病</h2>
+<p><strong>定义与临床表现</strong></p>
+<ul>
+<li>脂溢性角化病（SK）又称老年疣，老年人最常见的<strong>良性表皮增生性肿瘤</strong>，源于角质形成细胞；与日晒、慢性炎症刺激有关。</li>
+<li>除掌跖、黏膜外任何部位，面、躯干多；椭圆形、略高起、棕褐至黑、界限清楚斑块，直径<strong>＜3cm</strong>；皮肤镜见<strong>脑回样结构、粉刺样开口、粟丘疹</strong>。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li>分棘层肥厚型、角化过度型、网状型、刺激型、菌落型、色素型；均见角化过度、棘层肥厚、乳头瘤样增生；<strong>边界平坦，与正常表皮同一平面</strong>。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>一般无需；必要时冷冻、激光、电烧灼，或切除＋病理。</li>
+</ul>
+<h2>第六节 汗管瘤</h2>
+<p><strong>定义与临床表现</strong></p>
+<ul>
+<li>汗管瘤（syringoma）为外泌汗腺末端导管分化的良性附属器肿瘤；多累及青年女性。</li>
+<li><strong>眼睑周围对称分布</strong>；粟粒大小肤色、淡黄或褐黄色半球形/扁平丘疹，<strong>1～3mm</strong>，多发密集不融合；女阴者常剧痒；很少消退。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>一般无需治疗；必要时激光、电灼、冷冻。</li>
+</ul>
+<h2>第七节 粟丘疹</h2>
+<p><strong>定义与临床表现</strong></p>
+<ul>
+<li>粟丘疹（milium）为表皮或毛囊、汗腺等附属器上皮来源的良性肿瘤或潴留性囊肿。</li>
+<li>原发者常见于新生儿（<strong>40%～50%</strong>），好发眼睑、颊、额；继发者位于原发病变周围（外伤、日晒、长期激素）。黄白色坚实粟粒样丘疹，<strong>1～2mm</strong>，可挤出角质样球状颗粒，脱落后不留瘢痕。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>多可自行消退；成人针挑剔出，或外用<strong>水杨酸、维 A 酸</strong>、激光消融。</li>
+</ul>
+<h2>第八节 皮角</h2>
+<p><strong>定义与临床表现</strong></p>
+<ul>
+<li>皮角（cutaneous horn）是一种<strong>临床形态学描述</strong>，多在脂溢性角化病、寻常疣、光线性角化病、鳞状细胞癌、疣状痣等皮损上发生。</li>
+<li>中老年男性，好发面部、头皮、颈、手背等曝光处；高度角化过度、质硬增生物，高度常<strong>大于横径</strong>；<strong>基底潮红、出血、浸润</strong>注意恶变。</li>
+</ul>
+<p><strong>诊断与治疗</strong></p>
+<ul>
+<li>可疑者须行<strong>病理检查</strong>；治疗以<strong>手术切除</strong>为主，其他方法去除者也应做病理，恶变进一步处理。</li>
+</ul>
+<h2>第九节 皮肤纤维瘤</h2>
+<p><strong>定义与临床表现</strong></p>
+<ul>
+<li>皮肤纤维瘤（dermatofibroma）又称结节性表皮下纤维化；多认为系微小损伤引起的成纤维细胞<strong>反应性增生</strong>，而非真正肿瘤。</li>
+<li>成年女性四肢尤其<strong>小腿伸侧</strong>；坚实结节，直径数毫米至 <strong>1cm</strong>，棕红至黑褐色；轻捏部分下陷，为<strong>"酒窝征"</strong>；泛发者与 SLE、HIV 相关。</li>
+</ul>
+<p><strong>组织病理与鉴别</strong></p>
+<ul>
+<li>真皮中下部，分<strong>纤维型</strong>、<strong>细胞型</strong>；应与皮肤隆突性纤维肉瘤、皮肤肌纤维瘤鉴别。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>一般不需，必要时切除＋病理。</li>
+</ul>
+<h2>第十节 光线性角化病</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>光线性角化病（AK）又称日光性、老年性角化病，为长期日光暴露所致的<strong>癌前期病变</strong>。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>中老年男性、白种人多发；好发头面颈、躯干上部、四肢等<strong>曝光部位</strong>；角化性丘疹 <strong>0.5～1cm</strong>，干燥粘连性鳞屑不易剥离，周围红晕。</li>
+<li>可增加鳞癌、BCC 风险，但<strong>通常不易转移</strong>。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li>分肥厚型、萎缩型、苔藓型、Bowen 型、棘层松解型、色素型 <strong>6 型</strong>；基底层非典型细胞芽状增生；<strong>异常表皮与正常表皮交替、界限清楚</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>与脂溢性角化病、盘状红斑狼疮、Bowen 病、扁平苔藓鉴别。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>单发或少者：冷冻、电灼、激光、手术；多发或大面积：光动力疗法，或外用<strong>维 A 酸、氟尿嘧啶、咪喹莫特</strong>，口服阿维 A。</li>
+</ul>
+<h2>第十一节 Bowen 病</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>Bowen 病亦称<strong>原位鳞状细胞癌</strong>，为表皮内鳞状细胞癌；与长期接触<strong>砷剂</strong>、慢性日光损伤、免疫抑制、<strong>高危型 HPV</strong> 感染有关。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>中老年多；好发曝光部位，躯干四肢近端亦可。</li>
+<li>孤立、<strong>边界清晰</strong>的暗红色斑片或斑块，缓慢增大，常有鳞屑、结痂、渗出，揭去呈暗红颗粒/肉芽状湿润面，<strong>很少出血</strong>；溃疡提示侵袭；约 <strong>5%</strong> 演变为侵袭性鳞癌。</li>
+</ul>
+<p><strong>组织病理与诊断</strong></p>
+<ul>
+<li>表皮各层非典型细胞；<strong>表皮基底膜带完整</strong>，破坏提示浸润癌。</li>
+<li>中老年、曝光部位、边界清晰的孤立皮损应考虑，<strong>活检可确诊</strong>；鉴别浅表型 BCC、斑块状银屑病、汗孔角化病、Paget 病、慢性单纯性苔藓。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li><strong>手术切除最有效</strong>；小皮损用电灼、冷冻、激光，或外用咪喹莫特、氟尿嘧啶；大皮损用光动力疗法。</li>
+</ul>
+<h2>第十二节 Paget 病</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>Paget 病又名<strong>湿疹样癌</strong>，以表皮内大而淡染的 <strong>Paget 细胞</strong>为特点；多源于乳腺导管及顶泌汗腺导管开口部的原位癌；分乳房型与乳房外型。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li><strong>乳房型</strong>：女性，单侧乳房及乳晕，平均 <strong>55 岁</strong>；湿疹样红斑、糜烂渗出，可溃疡及<strong>乳头回缩</strong>；常伴乳腺癌，可有腋窝淋巴结转移。</li>
+<li><strong>乳房外型</strong>：女外阴、男阴茎阴囊最常见，肛周、腋窝亦可；部分合并直肠、尿路、宫颈或卵巢肿瘤。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li>表皮内单个或巢状 Paget 细胞：胞体大、<strong>无细胞间桥</strong>、胞质丰富淡染，<strong>PAS 反应阳性、耐淀粉酶</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>中老年单侧乳房或顶泌汗腺区湿疹样斑片、<strong>按湿疹治疗无效</strong>应怀疑，活检确诊；鉴别湿疹、Bowen 病、BCC。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>乳房型按分期选<strong>保乳（局部切除＋放疗）</strong>或乳房切除；乳房外型<strong>广泛深切除</strong>，复发常见需随访；不耐手术或大皮损可用光动力。</li>
+</ul>
+<h2>第十三节 基底细胞癌</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>基底细胞癌（BCC）又称基底细胞上皮瘤；<strong>分化较好、生长缓慢、有局部破坏性、极少转移</strong>；与长期日晒、大剂量 X 线、烧伤瘢痕有关。</li>
+</ul>
+<p><strong>临床表现</strong> <span class="star">★</span></p>
+<ul>
+<li>好发老年人<strong>日光暴露部位</strong>，尤颜面部。分型：</li>
+<li><strong>结节型（最常见）</strong>：灰白或蜡样小结节→溃疡，绕以<strong>珍珠状向内卷曲的隆起边缘</strong>，即<strong>侵蚀性溃疡（rodent ulcer）</strong>；囊肿型为其变异型。</li>
+<li><strong>表浅型</strong>：躯干部，红色鳞屑性斑片，细线状珍珠状边缘。</li>
+<li><strong>硬斑病型</strong>：头面部，黄白蜡样硬化斑块，似局限性硬皮病。</li>
+<li><strong>色素型</strong>：褐色或深黑色，易误诊为恶性黑素瘤。</li>
+<li><strong>Pinkus 纤维上皮瘤型</strong>：背部，类似纤维瘤。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li>瘤细胞团位于真皮内<strong>与表皮相连</strong>；似基底细胞，<strong>周边栅栏状排列</strong>、无间变；瘤团周围<strong>裂隙</strong>（典型表现）；分结节、色素、硬斑病、表浅、角化、囊肿、腺样、Pinkus、微小结节、基底鳞癌等型。</li>
+</ul>
+<p><strong>诊断与鉴别诊断</strong></p>
+<ul>
+<li>鉴别鳞状细胞癌、Bowen 病、Paget 病、光线性角化病、黑素瘤、SK。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>理想为<strong>手术切除</strong>，建议 <strong>Mohs 外科切除术</strong>；不能手术者用光动力、放疗、电灼、激光、冷冻；外用维 A 酸、咪喹莫特、氟尿嘧啶；晚期用 Hedgehog 抑制剂<strong>索立德吉</strong>。</li>
+</ul>
+<h2>第十四节 鳞状细胞癌</h2>
+<p><strong>定义与病因</strong> <span class="star">★</span></p>
+<ul>
+<li>鳞状细胞癌（SCC）简称鳞癌，为鳞状上皮细胞肿瘤；<strong>TP53 突变</strong>最常见。危险因素：①紫外线、放射线、热辐射；②化学致癌物（砷、多环芳烃、煤焦油、蒽、铬酸盐等）；③<strong>HPV 16、18、30、33 型</strong>；④慢性皮肤病（慢性伤口、慢性骨髓炎、盘状红斑狼疮、汗孔角化病）；⑤遗传（着色性干皮病、白化病）；⑥免疫抑制（器官移植、HIV 感染）。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>老年人曝光部位；小而硬红色结节→疣状/乳头瘤状，中央溃疡、易坏死出血，<strong>边缘宽、高起呈菜花状</strong>，质坚实、恶臭；可侵犯深部及淋巴结转移。</li>
+<li>转移高危：直径 <strong>≥2cm</strong>、继发放射性皮炎/焦油角化病/瘢痕、发生于<strong>口唇、耳廓、阴茎、女阴、肛门</strong>及免疫抑制者。</li>
+</ul>
+<p><strong>组织病理与鉴别</strong></p>
+<ul>
+<li>癌巢侵入真皮网状层或更深；非典型鳞状细胞、<strong>细胞间桥消失</strong>、可见角化不良和<strong>角珠</strong>。</li>
+<li>与角化棘皮瘤、BCC 鉴别，主要靠病理。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>应<strong>彻底治疗</strong>以免转移；以<strong>手术切除</strong>为主（标准切除＋切缘评估、Mohs，必要时淋巴结清扫）；较小原位或高分化＜1cm 可刮除＋电干燥；光动力、维 A 酸、干扰素亦可；放疗仅部分有效。</li>
+<li>已转移或晚期：顺铂、多柔比星、博来霉素化疗，或 PD-1 抑制剂、EGFR 单抗。</li>
+</ul>
+<h2>第十五节 蕈样肉芽肿</h2>
+<p><strong>定义</strong></p>
+<ul>
+<li>蕈样肉芽肿（MF）是原发性皮肤 T 细胞淋巴瘤（CTCL）最常见类型，属结外非霍奇金淋巴瘤；慢性进行性，可累及淋巴结和内脏。</li>
+</ul>
+<p><strong>临床表现（分期）</strong> <span class="star">★</span></p>
+<ul>
+<li><strong>斑片期</strong>：似湿疹、慢性单纯性苔藓，<strong>剧烈顽固性瘙痒</strong>。</li>
+<li><strong>斑块期</strong>：暗红至紫色浸润性斑块，边缘环状、弓形或匐行性；面部受累成<strong>"狮面"</strong>。</li>
+<li><strong>肿瘤期</strong>：褐红色隆起结节，易破溃成深在溃疡、基底坏死灰白；常数年内死亡；直接以肿瘤起病者为暴发型，预后差；各期可重叠。</li>
+<li><strong>淋巴结最常受累</strong>，依次为脾、肺、肝、骨髓等。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li><strong>亲表皮现象</strong>、<strong>Pautrier 微脓肿</strong>；真皮上部带状多形性浸润；异型 T 细胞核呈<strong>脑回状</strong>；<strong>TCR 基因重排</strong>辅助诊断（早期阳性率低）。</li>
+</ul>
+<p><strong>诊断</strong></p>
+<ul>
+<li>斑片期常难诊断；斑块期、肿瘤期据临床＋病理诊断。ISCL/EORTC 早期 MF 诊断评分（临床、病理主要＋次要标准、TCR 重排 1 分、CD2/CD3/CD5/CD7 表达异常 1 分），<strong>总分 ≥4 分</strong>可诊断。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>局部：外用糖皮质激素、维 A 酸、氮芥，光疗及放疗。</li>
+<li>系统：干扰素等生物免疫调节剂；皮肤外转移者用化疗（环磷酰胺、甲氨蝶呤等）、组蛋白去乙酰化酶抑制剂、靶向治疗，并与血液科会诊。</li>
+</ul>
+<h2>第十六节 黑素瘤</h2>
+<p><strong>定义与病因</strong></p>
+<ul>
+<li>黑素瘤（melanoma）又称恶性黑素瘤，来源于黑素细胞、<strong>恶性程度较高</strong>；可发生于皮肤、黏膜交界处、眼脉络膜、软脑膜。</li>
+<li>易感基因 <strong>CDKN2a、CDK4、MC1R、BAP1</strong>；环境（日光浴床、强日晒）；外伤、病毒感染可能相关。</li>
+</ul>
+<p><strong>临床表现</strong> <span class="star">★</span></p>
+<ul>
+<li>好发 <strong>60 岁以上男性</strong>，白种人多发，<strong>3%～10%</strong> 有家族史，我国每年新诊断约 <strong>2 万例</strong>。分 4 种临床亚型：</li>
+<li><strong>肢端雀斑痣样黑素瘤</strong>：我国常见，占亚洲人黑素瘤 <strong>50%</strong>；好发掌跖、甲及甲周，呈<strong>纵行带状色素条纹</strong>、<strong>Hutchinson 征</strong>；进展快，<strong>存活率仅 11%～15%</strong>。</li>
+<li><strong>恶性雀斑痣样黑素瘤</strong>：老年日光暴露部位；淡褐至褐色不均匀斑片，边缘不规则；<strong>生长慢、转移晚</strong>。</li>
+<li><strong>结节性黑素瘤</strong>：蓝黑或暗褐色隆起结节，迅速增大、可溃疡。</li>
+<li><strong>浅表扩散性黑素瘤</strong>：躯干四肢；直径很少超过 <strong>2.5cm</strong>，出现丘疹、结节、硬化、溃疡提示预后不良。</li>
+<li>皮肤镜：<strong>不对称、色素不均匀、不规则条纹/小点/球、污斑、蓝白幕</strong>。</li>
+<li>教材未列 ABCDE 法则；通用：<strong>A</strong> 不对称、<strong>B</strong> 边缘不规则、<strong>C</strong> 颜色不均、<strong>D</strong> 直径＞6mm、<strong>E</strong> 演变。</li>
+</ul>
+<p><strong>组织病理</strong></p>
+<ul>
+<li>异型黑素瘤细胞水平及垂直扩展；<strong>多巴、酪氨酸酶强阳性</strong>，<strong>S-100、HMB-45</strong> 有助诊断；预后取决于<strong>浸润深度（Clark 分级）</strong>或<strong>厚度（Breslow 厚度）</strong>。</li>
+</ul>
+<p><strong>诊断与鉴别诊断</strong></p>
+<ul>
+<li>鉴别交界痣、混合痣、色素性 BCC、脂溢性角化病、化脓性肉芽肿、Kaposi 肉瘤、甲下外伤性血肿。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li><strong>手术切除</strong>为理想疗法，<strong>肿瘤厚度决定切缘</strong>；较厚或高危者行前哨淋巴结活检，阳性者行区域淋巴结清扫。</li>
+<li>已转移：化疗或联合化疗＋干扰素；肢端者局部灌注化疗；放疗缓解压迫及骨痛。</li>
+<li>免疫治疗：<strong>PD-1 抑制剂、CTLA-4 单抗</strong>；靶向治疗：<strong>BRAF、MEK、KIT 抑制剂</strong>。</li>
+</ul>
+</div>
+</section><section class="chapter" id="ch29">
+<div class="chapter-head reveal">
+<div class="chapter-kicker">第二篇 · 各论</div>
+<h1>第二十九章 性传播疾病</h1>
+</div>
+<div class="chapter-body">
+<h2>第一节 概论</h2>
+<p><strong>定义与范畴</strong></p>
+<ul>
+<li>STD：主要通过性接触、类似性行为及间接性接触传染的一组疾病；可致泌尿生殖器官病变、淋巴结受累，甚至血行播散侵犯全身。</li>
+<li>我国2013年《性病防治管理办法》规定6种：梅毒、淋病、生殖道衣原体感染、尖锐湿疣、生殖器疱疹、艾滋病；广义还包括软下疳、性病性淋巴肉芽肿、阴道毛滴虫病、阴虱病等。</li>
+</ul>
+<p><strong>常见病原体（表29-1）</strong></p>
+<ul>
+<li>淋病—淋病奈瑟球菌；梅毒—梅毒螺旋体；尖锐湿疣—人乳头瘤病毒；生殖道衣原体感染及性病性淋巴肉芽肿—沙眼衣原体；生殖器疱疹—单纯疱疹病毒；软下疳—杜克雷嗜血杆菌；艾滋病—人类免疫缺陷病毒。</li>
+<li>其他：念珠菌（生殖器念珠菌病）、阴道毛滴虫、阴虱、疥螨（疥疮）、传染性软疣病毒。</li>
+</ul>
+<p><strong>传播途径</strong></p>
+<ul>
+<li>性接触（最主要）；间接接触（污染衣物、公共用品、卫生器具）；血液及血液制品；母婴垂直（胎盘、产道、母乳）；医源性；器官移植、人工授精。</li>
+</ul>
+<p><strong>流行与病征管理</strong></p>
+<ul>
+<li>2023年我国报告梅毒530 116例、淋病103 613例、艾滋病58 903例；梅毒、淋病居甲乙类法定传染病第3、4位。</li>
+<li>病征管理：分为男性尿道分泌物、女性阴道分泌物异常、外生殖器溃疡、外生殖器新生物、女性下腹痛、腹股沟淋巴结肿大、阴囊肿胀、新生儿结膜炎8大病征；简便快捷、适于基层，但可过度治疗、漏诊及漏治无症状者。</li>
+</ul>
+<p><strong>防治原则</strong></p>
+<ul>
+<li>宣传教育为主、标本兼治、综合治理；完善法律保障、规范疫情报告、加强行为干预（推广安全套、性伴侣同治）。</li>
+</ul>
+<h2>第二节 梅毒</h2>
+<p><strong>定义・病因</strong></p>
+<ul>
+<li>梅毒：TP引起的慢性传染病，主要经性接触、母婴垂直传播和血液传播；可侵犯全身组织器官，经胎盘致流产、早产、死产及胎传梅毒。</li>
+<li>TP（苍白螺旋体）：8～14个规则螺旋；旋转、蛇行、伸缩3种运动；人工培养困难，家兔睾丸保存传代；横断分裂，增代30～33小时；厌氧；普通消毒剂易杀灭；耐寒，4℃存活3天，-78℃数年仍有传染性。</li>
+<li>黏多糖酶与致病性有关，对皮肤、主动脉、眼、胎盘、脐带亲和力高→闭塞性动脉内膜炎、动脉周围炎、坏死溃疡。</li>
+<li>抗原：非特异性（心磷脂）与特异性（TP抗原）；前者治疗后滴度下降至消失，复发或再感染升高，少数血清固定；后者无保护作用，长期存在。</li>
+</ul>
+<p><strong>传播途径</strong></p>
+<ul>
+<li>唯一传染源为患者，皮损、血液、精液、乳汁、唾液均含TP。</li>
+<li>性接触约95%；未治疗者感染后1～2年传染性最强，4年以上基本无传染性。</li>
+<li>母婴：妊娠4个月后经胎盘及脐静脉传播；未治疗的一期、早期潜伏、晚期潜伏梅毒孕妇垂直传播概率分别为70%～100%、40%、10%。</li>
+<li>其他：冷藏3天内血液仍有传染性；医源性、接吻、哺乳、污染用具。</li>
+</ul>
+<p><strong>一期梅毒</strong></p>
+<ul>
+<li>硬下疳：好发外生殖器（90%）；小红斑→无痛性炎性丘疹→硬结→单个1～2cm圆形或椭圆形无痛溃疡，边界清、周边水肿隆起、基底肉红色、软骨样硬度、浆液性分泌物含大量TP；未治疗持续3～4周，治疗后1～2周消退。</li>
+<li>近卫淋巴结肿大：硬下疳后1～2周出现；单或双侧、无痛、孤立不粘连、质中、不化脓破溃、表面无红肿热、轻压痛，消退需数月；穿刺见大量TP。一般无全身症状。</li>
+</ul>
+<p><strong>二期梅毒</strong></p>
+<ul>
+<li>硬下疳消退3～4周后（感染9～12周后）发生，少数同时出现；菌血症播散。</li>
+<li>梅毒疹：泛发、不痒或微痒；掌跖疹绿豆至黄豆大、铜红色、浸润性、领圈样脱屑、互不融合（特征性）。</li>
+<li>扁平湿疣：肛周、外生殖器、会阴等；肉色或粉红色扁平丘疹或斑块，表面糜烂湿润，含大量TP。</li>
+<li>梅毒性秃发虫蚀状、非永久性；黏膜损害呈红斑、水肿、糜烂，覆灰白膜。</li>
+<li>系统损害：骨膜炎最常见（长骨、夜间痛）、对称性关节炎（昼轻夜重）；眼、神经损害；全身淋巴结肿大50%～80%。</li>
+<li>二期早发未经治疗2～3个月皮损自行消退；复发梅毒皮损少、形态奇特，呈环状、弓形、弧形。</li>
+</ul>
+<p><strong>三期梅毒</strong></p>
+<ul>
+<li>早期梅毒未治或治疗不充分，经3～4年（最早2年、最晚20年），40%发生。</li>
+<li>结节性梅毒疹：头面、肩背、四肢伸侧，0.2～1cm簇集铜红色浸润性结节，无自觉症状。</li>
+<li>树胶肿：三期梅毒标志、破坏性最强；好发小腿；单发无痛皮下结节→2～10cm穿凿状溃疡，黏稠树胶状分泌物，愈后萎缩性瘢痕。</li>
+<li>骨梅毒：长骨骨膜炎最常见，致佩刀胫；心血管梅毒（10%，感染10～20年后）：主动脉炎、主动脉瓣关闭不全、主动脉瘤；神经梅毒（10%，感染3～20年后）：无症状、脑膜、实质性（脊髓痨、麻痹性痴呆）等。</li>
+</ul>
+<p><strong>先天性梅毒</strong></p>
+<ul>
+<li>特点：不发生硬下疳；早期病变较获得性重；骨骼、感觉器官受累多而心血管受累少。</li>
+<li>早期：皮损多出生3周后出现；早产、貌似老人；口周及肛周皲裂→放射状瘢痕（特征性）；梅毒性鼻炎（生后1～2个月，可致鞍鼻）；骨软骨炎、梅毒性假瘫。</li>
+<li>晚期：5～8岁发病，13～14岁出现多种表现；基质性角膜炎约90%；佩刀胫、Clutton关节；1/3～1/2无症状神经梅毒。</li>
+<li>标志性损害：哈钦森牙、桑葚齿、胸锁关节增厚、基质性角膜炎、神经性耳聋；哈钦森三联征＝哈钦森牙＋神经性耳聋＋基质性角膜炎。</li>
+</ul>
+<p><strong>潜伏梅毒</strong></p>
+<ul>
+<li>有感染史、无临床症状或症状已消失、除血清学阳性外无阳性体征、脑脊液正常；病程≤2年为早期潜伏梅毒，＞2年为晚期潜伏梅毒。</li>
+</ul>
+<p><strong>实验室检查<span class="star">★</span></strong></p>
+<ul>
+<li>TP直接检查：暗视野显微镜、镀银染色、吉姆萨染色、直接免疫荧光（DFA），适用于硬下疳、扁平湿疣。</li>
+<li>血清学：非梅毒螺旋体抗原血清试验（RPR、TRUST、VDRL）；梅毒螺旋体抗原血清试验（TPHA、TPPA、FTA-ABS）；为确诊主要依据。</li>
+<li>判读：一期早期阴性、后期阳性，不可凭一次阴性排除；二期强阳性；晚期非TP试验多阳性，TP抗原试验阳性；非特异性抗体滴度用于疗效及复发判断，特异性抗体不作疗效指标。</li>
+<li>脑脊液（CSF）：白细胞、蛋白、VDRL、PCR、胶体金；CSF-VDRL为神经梅毒可靠诊断依据（无FTA-ABS、VDRL时可用TPPA及RPR/TRUST替代）；CSF-TP核酸阳性或CXCL13升高可作参考；白细胞计数为疗效敏感指标。神经梅毒CSF：白细胞≥5×10⁶/L、蛋白＞0.5g/L、VDRL阳性。</li>
+<li>影像学：X线、彩超、CT/MRI分别用于骨关节、心血管、神经梅毒。</li>
+</ul>
+<p><strong>诊断与鉴别</strong></p>
+<ul>
+<li>一期：接触史＋潜伏期＋典型表现＋实验室；鉴别生殖器疱疹、软下疳、固定型药疹、白塞病等。</li>
+<li>二期：鉴别玫瑰糠疹、银屑病、药疹、扁平苔藓、股癣、淋巴瘤。</li>
+<li>三期：鉴别皮肤结核、麻风、皮肤肿瘤；神经及心血管梅毒分别与其他神经、心血管病鉴别。</li>
+</ul>
+<p><strong>治疗<span class="star">★</span></strong></p>
+<ul>
+<li>首选青霉素：血药浓度0.03U/ml即杀TP，须稳定维持10天以上；常用苄星青霉素、普鲁卡因水剂青霉素G、水剂青霉素G；头孢曲松钠为过敏者优先替代；四环素类、大环内酯类疗效较差。</li>
+<li>早期梅毒：苄星青霉素240万U分两侧臀部肌注1～2次；或普鲁卡因青霉素G 120万U/d肌注×15天；过敏者头孢曲松0.5～1.0g/d×10天，或多西环素100mg每天2次×15天；阿奇霉素2g顿服（禁用于男-男性交者、HIV感染者、孕妇）。</li>
+<li>晚期梅毒：苄星240万U每周1次×3；或普鲁卡因120万U/d×20天；可第二疗程（间隔2周）；过敏者多西环素100mg每天2次×30天。</li>
+<li>心血管梅毒：先治心衰；青霉素小剂量递增（第1天10万U 1次、第2天10万U 2次、第3天20万U 2次），第4天起普鲁卡因80万U/d×20天共2疗程，或苄星240万U每周1次×3；须排除神经梅毒；过敏者多西环素30天。</li>
+<li>神经梅毒：先口服泼尼松；水剂青霉素G 1 800万～2 400万U/d分4～6次静脉×10～14天，继以苄星240万U每周1次×3；或普鲁卡因240万U/d＋丙磺舒2.0g/d×10～14天，继以苄星×3；替代头孢曲松2g/d×10～14天；过敏者多西环素100mg每天2次×30天。</li>
+<li>妊娠梅毒：按同期方案；多西环素、阿奇霉素禁用；妊娠初3个月及末3个月各1疗程；过敏慎用头孢曲松；红霉素500mg每天4次（早期14天、晚期30天，不能通过胎盘）；停哺乳后多西环素复治。</li>
+<li>早期先天梅毒：水剂青霉素G 10万～15万U/(kg·d)（7天内5万U/kg q12h，7天后q8h）×10～14天；或普鲁卡因5万U/(kg·d)×10～14天；脑脊液正常者苄星5万U/kg单次。</li>
+<li>晚期先天梅毒：水剂20万～30万U/(kg·d)分4～6次×10～14天，或普鲁卡因5万U/(kg·d)×10～14天（1～2疗程）；替代头孢曲松250mg/d×10～14天；过敏者红霉素20～30mg/(kg·d)×30天；＜8岁禁用四环素。</li>
+</ul>
+<p><strong>注意事项・随访</strong></p>
+<ul>
+<li>及早、足量、规则治疗；性伴侣同治；治疗期间禁性生活。</li>
+<li>随访至少3年：第1年每3个月、第2年每半年、第3年年末各1次；神经梅毒每6个月查CSF；妊娠梅毒分娩前每月1次；婴儿生后第1、2、3、6、12个月随访。病程1年以上、复发、血清固定、视力听力异常者查CSF。</li>
+<li>吉-海反应：TP迅速杀死释放异种蛋白的急性超敏反应；首次用药后24小时内，寒战、发热、头痛、呼吸加快、心动过速、原发病加重，重者主动脉破裂；预防用泼尼松0.5mg/(kg·d)×3天（治疗前1天开始）。</li>
+<li>血清固定：规范治疗并充分随访（一期1年、二期2年、晚期3年）后非TP试验维持滴度（多≤1∶8）超过3个月，排除再感染、神经梅毒等。</li>
+</ul>
+<h2>第三节 淋病</h2>
+<p><strong>定义・病因</strong></p>
+<ul>
+<li>淋病奈瑟球菌（淋球菌）引起泌尿生殖系统化脓性感染，可有眼、咽、直肠及播散性感染；潜伏期短、传染性强。</li>
+<li>革兰氏阴性双球菌，0.6～0.8μm；适宜35～36℃、pH 7.2～7.5、5%～7% CO₂；52℃ 5分钟、60℃ 1分钟死亡。</li>
+<li>人是唯一天然宿主；侵犯柱状及移行上皮致化脓；治疗不及时成慢性病灶。</li>
+</ul>
+<p><strong>传播途径</strong></p>
+<ul>
+<li>主要性接触；少数间接接触；女性尿道生殖道短易感染；新生儿经产道致淋菌性眼炎。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>潜伏期2～10天，平均3～5天。</li>
+<li>男性：尿频尿急尿痛，尿道口红肿、稀薄黏液→24小时后黄色脓性；终末血尿、血精、夜间痛性勃起；10～14天减轻，1个月后基本消失但未愈。</li>
+<li>女性：60%无症状；宫颈炎（宫颈口红肿触痛、脓性分泌物）、尿道炎、前庭大腺炎。女童多为弥漫性阴道炎。</li>
+<li>其他：肛门直肠炎（肛交）、咽炎（口交）、结膜炎（成人单侧、新生儿双侧）。</li>
+<li>并发症：男性后尿道炎、前列腺炎、精囊炎、附睾炎、尿道狭窄、不育；女性盆腔炎→异位妊娠、不孕。</li>
+<li>播散性淋球菌感染（1%～3%）：发热寒战，关节附近瘀斑上脓疱、血疱、坏死；关节炎、腱鞘炎、心内膜炎；血、关节液、皮损培养阳性。</li>
+</ul>
+<p><strong>诊断・治疗</strong></p>
+<ul>
+<li>诊断：病史＋典型表现＋涂片镜检、培养、核酸扩增试验（NAAT）；鉴别非淋菌性尿道炎、念珠菌及滴虫性阴道炎。</li>
+<li>尿道炎、宫颈炎、直肠炎：头孢曲松1.0g单次肌注；或大观霉素2.0g（宫颈炎4.0g）单次肌注；或头孢克肟400mg口服，或头孢噻肟1g单次肌注。</li>
+<li>咽炎、妊娠期淋病、成人眼炎：头孢曲松1.0g单次肌注或头孢噻肟1g单次肌注；新生儿眼炎头孢曲松25～50mg/(kg·d)（单剂≤125mg）×3天。</li>
+<li>盆腔炎、播散性、附睾炎、前列腺炎、精囊炎：头孢曲松1.0g/d≥10天，或大观霉素4.0g/d分2次≥10天。</li>
+<li>判愈：症状体征消失，1周后培养阴性或3周后NAAT阴性。</li>
+</ul>
+<h2>第四节 生殖道衣原体感染</h2>
+<p><strong>定义・病因</strong></p>
+<ul>
+<li>沙眼衣原体（CT）血清型D～K引起，主要经性接触，症状轻微、迁延，常致上生殖道感染；最常见STD之一。</li>
+<li>发育周期：原体（感染性）→始体（无感染性）→原体；56～60℃ 5～10分钟、-70℃数年；常用消毒剂可杀灭。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>潜伏期1～3周，50%以上无症状。</li>
+<li>男性尿道炎：较淋病轻；尿道刺痒、烧灼感，尿道口轻度红肿、浆液性分泌物少、糊口现象；50%～60%淋病合并；可伴附睾炎、前列腺炎；Reiter综合征（尿道炎、结膜炎、关节炎）。</li>
+<li>女性黏液性宫颈炎：白带增多、宫颈水肿糜烂，半数以上无症状；上行致输卵管炎、异位妊娠、不孕、肝周炎；仅25%有尿道炎。</li>
+<li>新生儿：结膜炎、肺炎。</li>
+</ul>
+<p><strong>诊断・治疗</strong></p>
+<ul>
+<li>检查：核酸检测、细胞培养、抗原检测；与淋病、白念珠菌、滴虫鉴别。</li>
+<li>推荐：阿奇霉素第1天1g、后2天各0.5g（共3天），或多西环素200mg/d分2次×10～14天；替代米诺环素、四环素、罗红霉素、克拉霉素、左氧氟沙星；妊娠仅红霉素或阿奇霉素。</li>
+<li>新生儿眼结膜炎：红霉素干糖浆50mg/(kg·d)分4次×2周；0.5%红霉素眼膏或1%四环素眼膏出生后立即涂眼可预防。</li>
+<li>判愈：2周抗原阴性、4周NAAT阴性。</li>
+</ul>
+<h2>第五节 尖锐湿疣</h2>
+<p><strong>定义・病因</strong></p>
+<ul>
+<li>HPV所致皮肤黏膜疣状增生性STD，主要经性行为传染；90%以上由HPV-6或HPV-11引起；合并HPV-16、18、31、33、35等高危型与癌前病变相关。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>潜伏期1～8个月，平均3个月；好发外生殖器及肛周湿润区；淡红小丘疹、柔软、顶端尖锐→乳头状、菜花状、鸡冠状、蕈样；白、粉红或污灰，易糜烂渗液出血；多数无症状。</li>
+<li>巨大型尖锐湿疣（Buschke-Loewenstein肿瘤）与HPV-6有关，可恶变。</li>
+<li>潜伏感染（外观正常、醋酸白阴性）；亚临床感染（肉眼不可辨、醋酸白阳性）；为复发主要原因。</li>
+<li>病理：乳头瘤样增生伴角化不全，凹空细胞（特征性）。</li>
+</ul>
+<p><strong>诊断・鉴别</strong></p>
+<ul>
+<li>病史＋典型表现；不典型者皮肤镜、阴道镜/肛门镜/尿道镜、HPV检测、组织病理；鉴别阴茎珍珠状丘疹、假性湿疣、扁平湿疣、Bowen病样丘疹病、生殖器鳞癌等。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>个体化。医院内：激光、冷冻、电灼、微波、巨大疣手术切除、三氯醋酸（小皮损，孕妇可用）、光动力；医院外：咪喹莫特乳膏、鬼臼毒素酊、氟尿嘧啶乳膏（孕妇不宜）；妊娠物理治疗可诱发流产。</li>
+</ul>
+<h2>第六节 生殖器疱疹</h2>
+<p><strong>定义・病因</strong></p>
+<ul>
+<li>HSV感染泌尿生殖器及肛周皮肤黏膜的慢性、复发性、难治愈STD；HSV-2约90%，HSV-1占10%～40%；病毒潜存骶神经节，诱因激活复发。</li>
+<li>传染源：患者、亚临床或无症状排毒者；皮损渗液、精液、前列腺液、宫颈阴道分泌物含病毒；主要经性接触。</li>
+</ul>
+<p><strong>临床表现</strong></p>
+<ul>
+<li>潜伏期2～12天。</li>
+<li>初发：簇集或散在小水疱→2～4天破溃成糜烂或浅溃疡→结痂自愈；疼痛、瘙痒、烧灼；腹股沟淋巴结肿痛、发热；病程2～3周。</li>
+<li>复发：原发后1～4个月，年均3～4次（可＞10次）；前驱症状；原部位；病情轻、病程7～10天。</li>
+<li>亚临床：无症状排毒、有传染性；不典型：红斑、微小裂隙、硬结、毛囊炎。</li>
+<li>妊娠可致流产早产死产及新生儿疱疹；合并HIV时病情重、复发频、排毒久、阿昔洛韦易耐药。</li>
+</ul>
+<p><strong>诊断・鉴别</strong></p>
+<ul>
+<li>病史＋典型表现＋实验室；鉴别硬下疳、接触性皮炎、带状疱疹、白塞病。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>休息、避免饮酒；安全套、有症状避免性生活；分娩前病情活动行剖宫产；系统治疗见第十章第一节；局部抗病毒、防继发感染。</li>
+</ul>
+<h2>第七节 艾滋病</h2>
+<p><strong>定义・病因</strong></p>
+<ul>
+<li>HIV破坏CD4⁺T淋巴细胞→严重免疫缺陷→机会性感染和肿瘤；HIV-1主要流行，HIV-2仅少数非洲国家；100℃ 20分钟灭活；紫外线、γ射线不能灭活。</li>
+</ul>
+<p><strong>传播途径</strong></p>
+<ul>
+<li>性接触；血液（输血、血制品、器官移植、文身、共用针具）；母婴（胎盘、产道、母乳）。呼吸道、食物、汗液、泪液、昆虫叮咬、握手等不传播。</li>
+</ul>
+<p><strong>临床分期</strong></p>
+<ul>
+<li>急性期：感染6个月内；发热最常见，伴咽痛、盗汗、皮疹、关节痛、淋巴结肿大；持续1～3周自行缓解。</li>
+<li>无症状期：4～8年；CD4⁺逐渐下降，可伴淋巴结肿大。</li>
+<li>艾滋病期：发热、腹泻、体重下降、淋巴结肿大；机会性感染（肺孢子菌肺炎、结核、非结核分枝杆菌、巨细胞病毒、单纯疱疹/带状疱疹、弓形体、念珠菌、新型隐球菌、马尔尼菲篮状菌）；肿瘤（卡波西肉瘤、淋巴瘤）；部分中青年痴呆。</li>
+<li>皮肤表现：90%发生；非感染性（脂溢性皮炎样等）；感染性（带状疱疹、单纯疱疹、疣、鹅口疮）；肿瘤（卡波西肉瘤、淋巴瘤）。</li>
+</ul>
+<p><strong>检查</strong></p>
+<ul>
+<li>HIV-1/2抗体为诊断“金标准”（初筛＋免疫印迹法WB确认）；病毒载量；CD4⁺减少、CD4⁺/CD8⁺倒置；基因型耐药检测。</li>
+</ul>
+<p><strong>诊断</strong></p>
+<ul>
+<li>HIV感染：①抗体初筛试验阳性＋确认试验阳性（核酸定性阳性或定量＞5 000拷贝/ml）；②流行病学史或临床表现＋两次核酸阳性；③HIV分离试验阳性。</li>
+<li>艾滋病期：成人及≥15岁，CD4⁺＜200个/μl，或持续发热38℃以上＞1个月、腹泻＞3次/日＞1个月、6个月内体重下降＞10%、反复口腔真菌感染、肺孢子菌肺炎、活动性结核、深部真菌感染、中青年痴呆、脑弓形体病、马尔尼菲篮状菌病、卡波西肉瘤或淋巴瘤等16项之一。</li>
+</ul>
+<p><strong>治疗</strong></p>
+<ul>
+<li>预防为主（安全套、不共用针具、献血筛查、母婴阻断）；暴露后预防（PEP）最迟不超过72小时；HAART（鸡尾酒疗法）≥3种药联合，确诊即治、终身治疗；机会性感染用敏感药物；卡波西肉瘤可皮损内注射长春新碱、放疗、联合化疗。</li>
+</ul>
+</div>
+</section>
+    <div class="footer">内容依据《皮肤性病学》第10版（崔勇、高兴华主编，人民卫生出版社，2024）整理，仅供复习参考。</div>
+  </div>
+</main>
+<button id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+<script>
+(function() {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.sidebar a'));
+  var sections = links.map(function(a) { return document.getElementById(a.dataset.target); });
+  var topBtn = document.getElementById('toTop');
+
+  function update() {
+    var pos = window.scrollY + 140;
+    var current = 0;
+    sections.forEach(function(sec, i) { if (sec && sec.offsetTop <= pos) current = i; });
+    links.forEach(function(a, i) { a.classList.toggle('active', i === current); });
+    topBtn.classList.toggle('show', window.scrollY > 600);
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+
+  topBtn.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  links.forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var el = document.getElementById(a.dataset.target);
+      if (!el) return;
+      e.preventDefault();
+      var offset = window.innerWidth > 1000 ? 24 : 74;
+      window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
+      history.replaceState(null, '', '#' + a.dataset.target);
+    });
+  });
+})();
+</script>
+</body>
+</html>
